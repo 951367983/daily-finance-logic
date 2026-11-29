@@ -1,0 +1,201 @@
+{
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T05:35+08:00",
+ "data_attribution": {
+  "a_share": "2026-11-27 收盘（上一交易日，中间隔周末）",
+  "us_stocks": "2026-11-27 半日市收盘（美东 13:00 / 北京 11-28 02:00；最近完整交易日为 11-25）",
+  "gold_fx": "2026-11-28 快照（周末未交易）",
+  "jewelry_bar": "2026-11-30 挂牌",
+  "note": "11-27 美股为半日市，成交约正常日一半（道指 365.41万手 vs 755万手≈48%；纳指 4937万 vs 9919万≈50%），涨跌不作方向依据；下一次完整美股收盘为北京 12-01 05:00"
+ },
+ "a_share": {
+  "sh_close": 3606.49,
+  "sh_chg_pct": 3.73,
+  "sh_chg_pts": 129.61,
+  "sh_turnover_yi": 9298,
+  "sz_close": 10814.02,
+  "sz_chg_pct": 7.24,
+  "cyb_close": 2443.96,
+  "cyb_chg_pct": 11.61,
+  "kc50_close": 1346.25,
+  "kc50_chg_pct": 15.07,
+  "kc_composite_close": 1489.77,
+  "kc_composite_chg_pct": 14.21,
+  "bj50_close": 851.79,
+  "bj50_chg_pct": 13.2,
+  "hs300_close": 4063.06,
+  "hs300_chg_pct": 4.17,
+  "csi500_close": 6313.63,
+  "csi500_chg_pct": 7.68,
+  "csi1000_close": 5982.91,
+  "csi1000_chg_pct": 8.15,
+  "csi_a500_close": 4853.29,
+  "csi_a500_chg_pct": 5.16,
+  "csi_dividend_close": 5483.72,
+  "csi_dividend_chg_pct": 0.07,
+  "turnover_total_yi": 20200,
+  "turnover_delta_yi": 6913,
+  "turnover_delta_yi_alt": 6824,
+  "up": 5380,
+  "down": 181,
+  "up_ratio_pct": 95.9,
+  "up_down_alt": "5491 只样本口径：涨 5266 / 平 41 / 跌 184",
+  "limit_up": 1408,
+  "limit_up_mainboard": 426,
+  "sealed": 447,
+  "seal_rate_pct": 67.2,
+  "limit_down": 1,
+  "max_streak": 6,
+  "note_limit": "1408 为 ≥9.8% 全口径（含创业板/科创板 20%）；426 为主板口径；两者分母不同，均标注",
+  "sectors_lead": {
+   "半导体": 14.97,
+   "通信服务(沪深300)": 12.31,
+   "信息技术(沪深300)": 11.68,
+   "GPU/光刻机/CPO/先进封装/AI算力/人形机器人": "集体大涨"
+  },
+  "sectors_lag": {
+   "能源(沪深300)": -1.56,
+   "能源(上证180)": -2.29,
+   "煤炭": "跌幅居前（中国神华 -4%）",
+   "银行": "跌幅居前（交行/建行 -2%）",
+   "电信": "下跌"
+  },
+  "semiconductor_share_of_turnover_pct": 13.9,
+  "semiconductor_turnover_yi": 2804.21,
+  "semiconductor_pe": 134.73
+ },
+ "us_stocks": {
+  "dow": 50774.94,
+  "dow_chg_pct": 1.18,
+  "nasdaq": 24129.5,
+  "nasdaq_chg_pct": 2.31,
+  "sp500": 7297.49,
+  "sp500_chg_pct": 1.6,
+  "sox_chg_pct": 4.69,
+  "russell2000_chg_pct": 1.71,
+  "week": {
+   "sp500_pct": 5.6,
+   "sp500_note": "2025年4月以来最佳单周",
+   "nasdaq_pct": 6.68,
+   "dow_pct": 5.46
+  },
+  "volume_ratio_half_session": {
+   "dow": "365.41万手 vs 11-25 的 754.71万手 ≈48%",
+   "nasdaq": "4937.40万 vs 9918.72万 ≈50%"
+  },
+  "note": "11-27 为半日市，非完整交易日"
+ },
+ "vix": 23.81,
+ "vix_chg_pct": -11.16,
+ "rates": {
+  "us10y_pct": 4.937,
+  "us10y_prev_pct": 4.847,
+  "us10y_chg_bp": 10,
+  "us2y_pct": 4.7,
+  "us2y_chg_bp": "+6~8",
+  "fed_funds": "3.75%-4.00%",
+  "cme_dec_hike_25bp_pct": 98.9,
+  "cme_dec_hold_pct": 1.1,
+  "cme_jan_cum_50bp_pct": 65.9,
+  "core_pce_pct": 3.3,
+  "core_pce_note": "2023年11月以来最高（10月数据）"
+ },
+ "dxy": 103.98,
+ "dxy_chg_pct": 0.31,
+ "dxy_note": "22 个月高位附近",
+ "gold": {
+  "spot_usd": 3653.23,
+  "spot_chg_pct": 2.4,
+  "spot_high": 3684.94,
+  "spot_low": 3557.36,
+  "spot_prev_close": 3567.64,
+  "two_day_low_1125": 3426.35,
+  "two_day_gain_pct": 6.62,
+  "comex_usd": 3681.1,
+  "comex_chg_pct": 3.27,
+  "shfe_cny_g": 781.36,
+  "shfe_chg_pct": 0.8,
+  "au_td_cny_g": 780.14,
+  "au_td_chg_pct": 0.56,
+  "silver_usd": 43.44,
+  "silver_chg_pct": 4.7,
+  "jewelry": {
+   "周大福": 1093.0,
+   "周大生": 1093.0,
+   "老凤祥": 1092.0,
+   "周生生": 1092.0,
+   "金至尊": 1091.0
+  },
+  "jewelry_chg": {
+   "周大福": 2.34,
+   "老凤祥": 2.06,
+   "周生生": 1.87,
+   "金至尊": 2.35
+  },
+  "bank_bar": {
+   "建设银行": 798.9,
+   "工商银行": 799.69,
+   "中国银行": 789.95,
+   "平安银行": 808.0,
+   "浦发银行": 795.0
+  },
+  "bank_bar_chg": {
+   "建设银行": 1.34,
+   "工商银行": 2.34,
+   "中国银行": 0,
+   "平安银行": 1.99,
+   "浦发银行": 0
+  },
+  "spread_cny_g": 294.1,
+  "spread_premium_pct": 36.81,
+  "spread_prev": {
+   "spread": 284.8,
+   "premium": 36.36,
+   "delta": 9.3
+  }
+ },
+ "oil": {
+  "wti_settle": 83.08,
+  "wti_chg_pct": -0.72,
+  "wti_close": 83.33,
+  "wti_high_intraday": 86.6,
+  "brent_main": 90.79,
+  "brent_main_chg_pct": -1.0,
+  "brent_cont": 95.27,
+  "brent_cont_chg_pct": -1.32
+ },
+ "fx": {
+  "usdjpy": 159.55,
+  "cnh": "6.6613（11-26 收）"
+ },
+ "hk": {
+  "hsi": 22694.77,
+  "hsi_chg_pct": 2.11,
+  "hstech": 3637.88,
+  "hstech_chg_pct": 6.45
+ },
+ "asia_other": {
+  "ftse_a50": 13180.8,
+  "ftse_a50_futures_main": 13063.0,
+  "kospi_note": "韩国拟将稳定基金由 10.76 万亿韩元扩至最高 20 万亿（11-29 讨论中，未落地）"
+ },
+ "key_event": {
+  "event_1": "融资保证金比例 100%→80%，11-22 发布、11-30 施行；杠杆 1 倍→1.25 倍；理论增量近 4000 亿（新开仓约 1000 亿 + 存量盘活约 3000 亿）。同日（11-22）创业板做市商制度征求意见、沪深降费（沪约 24 亿/深约 22 亿，另一源 13.68/13.9 亿）。11-27 国常会盘中 12:24 发通稿：'资本市场事关经济发展大局'、'加力发挥国家队稳市作用'、'优化中央汇金类平准基金功能'、'提供充足流动性保障'、'谋划出台增量政策'、'加强输入性风险防范应对'；三个首次（一月内两提、285 字史上最长、国家队首次入稿）",
+  "event_2": "金价 11-25 盘中最低 3426.35（15 个月新低）→ 11-27 收 3653.23（+2.40%），两天 +6.62%，三周来首次周涨；同日 12 月加息定价 98.9%、10Y +10bp 至 4.937%、DXY 103.98（22 个月高位）——三逆风并存而金价上涨；香港 11-28 宣布 2028 年黄金仓储超 2000 吨、明年 Q1 启用黄金中央清算系统",
+  "margin_balance": {
+   "total_yi": 22200,
+   "as_of": "2026-11-19",
+   "drop_from_peak_yi": 8107,
+   "drop_pct": 26.7,
+   "avg_guarantee_ratio_pct": 247.7,
+   "note": "平均担保比例 247.7%，远高于 150% 预警线与 130% 平仓线；杠杆水平不高但意愿弱"
+  }
+ },
+ "next_catalyst": [
+  "2026-11-30 融资保证金 80% 施行首日（两融数据为第一检验）",
+  "2026-12-01 05:00 第一个完整美股收盘",
+  "2026-12-08~09 FOMC（加息 25bp 定价 98.9%）",
+  "12 月中旬 美国最新通胀数据",
+  "国常会'增量政策'部委配套细则落地时点"
+ ]
+}
