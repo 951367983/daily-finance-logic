@@ -1,205 +1,142 @@
 {
-  "date": "2026-12-01",
-  "generated_at": "2026-12-01T05:40:00+08:00",
-  "data_attribution": {
-    "a_share": "2026-11-30 收盘（上一交易日，正常）",
-    "us_stocks": "2026-11-30 收盘（北京时间 2026-12-01 05:00 收盘，完整交易日）",
-    "gold_fx": "2026-12-01 05:25 快照（伦敦金仍在交易，未收盘）",
-    "jewelry_bar": "2026-12-01 挂牌"
+ "date": "2026-12-02",
+ "generated_at": "2026-12-02T05:30:00+08:00",
+ "data_ownership": {
+  "A股": "2026-12-01 收盘",
+  "美股": "2026-12-01 收盘（北京12-02 05:00）",
+  "黄金/汇率": "2026-12-02 05:28 快照（伦敦金未收盘）",
+  "金店": "2026-12-02 挂牌"
+ },
+ "A股": {
+  "上证": {
+   "close": 3653.2225,
+   "chg_pct": -0.58,
+   "amt_yi": 8872.96
   },
-  "a_share": {
-    "sh_close": 3674.49,
-    "sh_pct": 1.89,
-    "sh_chg": 68.01,
-    "sh_open": 3600.54,
-    "sh_high": 3674.49,
-    "sh_low": 3592.51,
-    "sh_turnover_yi": 10948.2,
-    "sz_close": 11153.74,
-    "sz_pct": 3.14,
-    "sz_chg": 339.72,
-    "sz_turnover_yi": 12289.24,
-    "cyb_close": 2542.18,
-    "cyb_pct": 4.02,
-    "cyb_chg": 98.22,
-    "cyb_low_dip_pct": -2.0,
-    "kc50_close": 1422.0,
-    "kc50_pct": 5.63,
-    "kc50_chg": 75.75,
-    "kc50_open": 1353.14,
-    "kc50_high": 1429.61,
-    "kc50_low": 1332.43,
-    "kc50_turnover_yi": 1674.06,
-    "kc50_turnover_rate": 2.4766,
-    "kc50_up": 608,
-    "kc50_down": 7,
-    "kc50_flat": 4,
-    "kc_composite_pct": 6.76,
-    "bz50_pct": 5.04,
-    "hs300_close": 4114.32,
-    "hs300_pct": 1.26,
-    "hs300_chg": 51.25,
-    "csi_dividend_close": 5466.81,
-    "csi_dividend_pct": -0.31,
-    "csi_dividend_chg": -16.92,
-    "turnover_total_yi": 23237.0,
-    "turnover_delta_yi": 3239.0,
-    "up": 4956,
-    "down": 525,
-    "flat": 98,
-    "up_ratio_pct": 88.8,
-    "limit_up": 233,
-    "limit_down": 0,
-    "gain_over_9pct": 516,
-    "nov_month_sh_pct": 2.1,
-    "nov_month_sz_pct": 2.95,
-    "nov_month_cyb_pct": 5.33,
-    "nov_month_kc_composite_pct": 11.91,
-    "nov_month_kc50_pct": 22.0,
-    "margin_balance_yi": 21437.36,
-    "margin_delta_yi": 90.93,
-    "margin_date": "2026-11-27",
-    "margin_to_float_pct": 2.44,
-    "margin_turnover_yi": 1848.34,
-    "margin_share_of_turnover_pct": 9.15,
-    "margin_1130_status": "待观察（11-30 数据未披露）"
+  "深成": {
+   "close": 11001.4592,
+   "chg_pct": -1.37,
+   "amt_yi": 10122.68
   },
-  "hk": {
-    "hsi_close": 22902.43,
-    "hsi_pct": 0.92,
-    "hsi_chg": 207.66,
-    "hsi_turnover_yi": 3198.67,
-    "hsce_pct": null,
-    "a50_close": 13287.07,
-    "a50_pct": 0.81
+  "创业板": {
+   "close": 2469.0919,
+   "chg_pct": -2.88,
+   "amt_yi": 5039.82
   },
-  "us_stocks": {
-    "dji_close": 50823.73,
-    "dji_pct": 0.1,
-    "dji_chg": 48.79,
-    "ixic_close": 24479.21,
-    "ixic_pct": 1.45,
-    "ixic_chg": 349.71,
-    "spx_close": 7344.73,
-    "spx_pct": 0.65,
-    "spx_chg": 47.24,
-    "vix": 21.57,
-    "vix_pct": -9.41,
-    "nvda_close": 150.49,
-    "nvda_nov_pct": -26.0,
-    "nvda_from_oct6_high_pct": -37.0,
-    "nvda_weight_spx_pct": 6.0,
-    "aapl_nov_pct": 3.0,
-    "note": "11-30 为 11-27 半日市之后第一个完整交易日"
+  "科创50": {
+   "close": 1371.68,
+   "chg_pct": -3.54
   },
-  "rates": {
-    "us10y_pct": 4.937,
-    "us10y_date": "2026-11-27（11-30 待观察）",
-    "us10y_nov_high_pct": 5.15,
-    "us2y_pct": 4.7,
-    "us2y_nov_high_pct": 4.88,
-    "real_10y_pct": 2.88
+  "北证50": {
+   "close": 858.31,
+   "chg_pct": -4.07
   },
-  "dxy": {
-    "value": 103.98,
-    "date": "2026-11-27（11-30 待观察）",
-    "nov_pct": 2.2,
-    "note": "彭博美元即期指数 11-30 +0.3%"
+  "沪深300": {
+   "close": 4082.2679,
+   "chg_pct": -0.78
   },
-  "gold": {
-    "xauusd": 3627.96,
-    "xauusd_pct": -1.78,
-    "xauusd_high": 3704.01,
-    "xauusd_low": 3608.44,
-    "xauusd_prev_close": 3693.68,
-    "snapshot": "2026-12-01 05:25",
-    "nov_high": 4148.6,
-    "nov_low": 3426.32,
-    "nov_low_date": "2026-11-25",
-    "rebound_from_low_pct": 8.1,
-    "comex": 3653.1,
-    "shfe_gold": 781.0,
-    "shfe_gold_pct": -0.43,
-    "gold_td": 779.4,
-    "gold_td_pct": -0.61,
-    "jewelry": {
-      "zhou_dafu": 1103.0,
-      "zhou_dafu_pct": 0.91,
-      "lao_feng_xiang": 1103.0,
-      "lao_feng_xiang_pct": 1.01,
-      "zhou_sheng_sheng": 1100.0,
-      "zhou_sheng_sheng_pct": 0.73,
-      "jin_zhi_zun": 1101.0,
-      "jin_zhi_zun_pct": 0.92
-    },
-    "bank_bar": {
-      "ccb": 803.2,
-      "ccb_pct": 0.54,
-      "icbc": 803.88,
-      "icbc_pct": 0.52,
-      "boc": 801.51,
-      "boc_pct": 1.46,
-      "ping_an": 806.4,
-      "ping_an_pct": -0.2,
-      "spdb": 814.0,
-      "spdb_pct": 2.39
-    },
-    "counter_minus_bar": 299.8,
-    "counter_premium_pct": 37.33,
-    "prev_counter_minus_bar": 294.1,
-    "prev_counter_premium_pct": 36.81,
-    "cboc_gold_reserve_oz_wan": 7830,
-    "cboc_months_buying": 24,
-    "cboc_oct_add_oz_wan": 83,
-    "global_cb_q3_tonnes": 321,
-    "global_cb_sep_tonnes": 61
+  "成交_两市北": {
+   "yi": 18996,
+   "prev": 23237,
+   "chg_yi": -4241,
+   "chg_pct": -18.29
   },
-  "oil": {
-    "wti_settle": 82.4,
-    "wti_settle_pct": -0.82,
-    "wti_close": 82.68,
-    "wti_nov_pct": -18.2,
-    "brent_close": 90.77,
-    "brent_pct": -0.08,
-    "brent_nov_pct": -18.0,
-    "lme_copper": 12094,
-    "lme_copper_pct": -0.55,
-    "lme_copper_nov_pct": -14.55
+  "涨平跌": {
+   "up": 1533,
+   "flat": 144,
+   "down": 3903
   },
-  "fx": {
-    "usdjpy": 159.59,
-    "usdjpy_pct": 0.03,
-    "usdcnh": 6.6523,
-    "usdcnh_pct": -0.04
+  "涨超9": 97,
+  "跌超9": 48
+ },
+ "港股": {
+  "恒指": {
+   "close": 22800.89,
+   "chg_pct": -0.44,
+   "amt_yi": 2041
   },
-  "key_event": [
-    "《违规转让证券案件行政处罚实施规则》2026-12-01 起施行（18 条，四类情形，双指标 2%/4000万、5%/5亿，最重罚至转让金额 1 倍）",
-    "融资保证金比例 80% 于 2026-11-30 起施行，首日 A股 成交 23237 亿、4956 只上涨、0 跌停",
-    "英伟达 11 月累跌 26%（2022-04 以来最差单月），较 10-06 高点 239.24 跌 37%；Q3 营收 1158 亿 +103%，应收 810 亿",
-    "标普 11-25 将英伟达 AA 评级列入负面观察（90 天）",
-    "AI 相关债务 6800 亿美元（10月），占非金融投资级债发行 31%",
-    "韩国 FC-BGA 基板加工设备交期由约 6 个月拉长至约 30 个月，触发 A股半导体设备与封装涨停潮",
-    "伦敦金 11-30 冲高 3704.57 后回落，12-01 早间 3627.96（-1.78%），11 月高点 4148.60、低点 3426.32"
-  ],
-  "next_catalyst": [
-    "2026-12-01 英伟达出席美国众议院三个委员会",
-    "2026-12-03 英伟达美国参议院银行委员会听证",
-    "2026-12-08/09 美联储 FOMC",
-    "2026-12-10 美国 11 月 CPI",
-    "2026-11-30 两融数据（预计 12-01 晚间披露）"
-  ],
-  "market_pricing": {
-    "priced_in": [
-      "12 月加息 25bp（CME 约 95%）",
-      "A股 政策双闸（11-30 融资保证金 80%、12-01 减持新规）",
-      "半导体设备短缺（交期 30 个月）",
-      "黄金超卖反弹已完成（3426→3704，+8.1%）"
-    ],
-    "falsify": [
-      "12 月不加息",
-      "今日成交跌破 1.8 万亿且涨跌家数反转",
-      "英伟达投资级利差自 23% 分位走阔",
-      "金价失守 3600 后下探 3500"
-    ]
+  "A50": {
+   "close": 13167.54,
+   "chg_pct": -0.9
   }
+ },
+ "美股": {
+  "道指": {
+   "close": 50935.33,
+   "chg_pct": 0.22
+  },
+  "纳指": {
+   "close": 24800.05,
+   "chg_pct": 1.31
+  },
+  "标普": {
+   "close": 7404.2,
+   "chg_pct": 0.81
+  },
+  "费半": "+4%以上",
+  "英伟达": {
+   "close": 156.7,
+   "chg_pct": 2.78
+  }
+ },
+ "商品": {
+  "WTI": {
+   "close": 86.41,
+   "chg_pct": 4.87
+  },
+  "布伦特": {
+   "close": 94.79,
+   "chg_pct": 4.81
+  },
+  "伦敦金": {
+   "last": 3605.1,
+   "chg_pct": -0.42,
+   "note": "12-02 05:28 未收盘"
+  },
+  "纽约金": {
+   "close": 3631.5,
+   "chg_pct": -0.94
+  }
+ },
+ "黄金零售": {
+  "周大福": 1085.0,
+  "老凤祥": 1086.0,
+  "建行金条": 787.5,
+  "工行金条": 788.66,
+  "差价": 297.5,
+  "溢价率_pct": 37.78,
+  "昨日溢价率_pct": 37.33
+ },
+ "汇率利率": {
+  "USDJPY": 160.84,
+  "USDCNH": 6.6646,
+  "DXY": {
+   "value": 104.375,
+   "date": "2026-11-30",
+   "note": "12-01 收盘待观察"
+  },
+  "美债10Y": {
+   "value": 4.937,
+   "date": "2026-11-27",
+   "note": "12-01 收盘待观察"
+  },
+  "VIX": {
+   "value": 21.96,
+   "date": "2026-11-30",
+   "note": "12-01 收盘待观察"
+  }
+ },
+ "两融": {
+  "value_yi": 21437.36,
+  "date": "2026-11-27",
+  "note": "11-28 至 12-01 待观察"
+ },
+ "pending": [
+  "12-01 美债10Y/2Y",
+  "12-01 DXY",
+  "12-01 VIX",
+  "11-28~12-01 两融",
+  "霍尔木兹通行量与战争险费率",
+  "12-10 美国11月CPI"
+ ]
 }
