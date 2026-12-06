@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-07",
+ "data_cutoff": "2026-12-04 close",
+ "a_share": {
+  "sh": 3618.689,
+  "sh_chg": -1.24,
+  "sz": 10701.0591,
+  "sz_chg": -3.03,
+  "cyb": 2354.09,
+  "cyb_chg": -4.48,
+  "hs300": 4005.7912,
+  "hs300_chg": -1.33,
+  "turnover_yi": 20232.6,
+  "turnover_prev_yi": 16282.7,
+  "up": 460,
+  "down": 5096,
+  "limit_up": 37,
+  "limit_down": 62,
+  "seal_rate": 58.0,
+  "heat": 8.0
+ },
+ "us": {
+  "dji": 50760.79,
+  "dji_chg": -0.77,
+  "spx": 7297.07,
+  "spx_chg": -1.47,
+  "ixic": 24186.78,
+  "ixic_chg": -2.37,
+  "sox_chg": -6.3,
+  "nvda_chg": -7.0
+ },
+ "rates": {
+  "us10y": 5.03,
+  "us2y": 4.81,
+  "us10y_chg_bp": -6.5,
+  "us2y_chg_bp": -7.0,
+  "note": "12-04 尾市，收盘待观察"
+ },
+ "fx": {
+  "dxy": 104.92,
+  "dxy_chg": -0.1,
+  "eur": null,
+  "gbp": null,
+  "usdjpy": 160.66,
+  "usdcnh": 6.665
+ },
+ "commodity": {
+  "gold": 3794.89,
+  "gold_chg": 1.63,
+  "gold_high": 3796.73,
+  "silver": 46.26,
+  "silver_chg": 0.73,
+  "brent": 90.86,
+  "brent_chg": -2.25,
+  "wti": 81.91,
+  "wti_chg": -1.55
+ },
+ "asia": {
+  "hsi_fut": 22253,
+  "hsi_fut_chg": -1.15,
+  "a50_fut": 12734,
+  "a50_fut_chg": -1.23
+ },
+ "event": {
+  "nfp_k": -6,
+  "nfp_exp_k": 90,
+  "unemp": 4.0,
+  "lfpr": 61.8,
+  "ahe_yoy": 3.0,
+  "dec_hike_odds": 92.9
+ },
+ "vix": null
+}
