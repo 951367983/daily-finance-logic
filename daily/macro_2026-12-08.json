@@ -1,0 +1,94 @@
+{
+ "date": "2026-12-08",
+ "data_cutoff": "2026-12-07 close (A-share & US)",
+ "a_share": {
+  "sh": 3600.6209,
+  "sh_chg": -0.50,
+  "sz": 10599.238,
+  "sz_chg": -0.95,
+  "cyb": 2301.07,
+  "cyb_chg": -2.25,
+  "kc50": 1328.37,
+  "kc50_chg": -2.40,
+  "hs300": 3994.1096,
+  "hs300_chg": -0.29,
+  "turnover_yi": 15743.2,
+  "turnover_prev_yi": 20232.6,
+  "turnover_chg_yi": -4489.4,
+  "turnover_chg_pct": -22.19,
+  "up": 1556,
+  "down": 3885,
+  "flat": 139,
+  "limit_up": 53,
+  "limit_down": 49
+ },
+ "us": {
+  "dji": 50420.61,
+  "dji_chg": -0.67,
+  "spx": 7222.54,
+  "spx_chg": -1.02,
+  "ixic": 23826.04,
+  "ixic_chg": -1.49,
+  "tsla": 368.12,
+  "tsla_chg": -10.36,
+  "tsla_pe": 452.17,
+  "sox_chg": null,
+  "note": "费半 12-07 收盘未取到，不引用 12-04 的 -6.3%"
+ },
+ "rates": {
+  "us10y": 5.01,
+  "us2y": 4.808,
+  "us30y": 5.391,
+  "us10y_intraday": 5.038,
+  "note": "12-07 尾市收盘"
+ },
+ "fx": {
+  "dxy": 104.66,
+  "dxy_chg": -0.25,
+  "usdjpy": 160.35,
+  "usdjpy_chg": -0.21,
+  "usdcnh": 6.6679,
+  "usdcnh_chg": 0.0435
+ },
+ "commodity": {
+  "gold_close_1207": 3809.72,
+  "gold_chg_1207": 0.39,
+  "gold_spot_1208_premkt": 3777.37,
+  "gold_spot_1208_chg": -0.85,
+  "gold_high": 3822.87,
+  "gold_low": 3747.15,
+  "brent": 89.89,
+  "brent_chg": -1.90,
+  "wti": 81.59,
+  "wti_chg": -1.88,
+  "note": "结算价对前结算价（91.63/83.15）；不可与 12-04 卡片口径相减"
+ },
+ "asia": {
+  "hsi": 22351.86,
+  "hsi_chg": 0.36,
+  "hstech": 3502.17,
+  "hstech_chg": 0.95,
+  "hscei": 7495.19,
+  "hscei_chg": 0.48,
+  "hk_turnover_hkd_yi": 1973.1,
+  "southbound_net_hkd_yi": -96.34
+ },
+ "macro_cn": {
+  "fai_ytd_yoy_1_10": -8.1,
+  "fai_oct_single": -16.9,
+  "realestate_ytd_yoy": -21.6,
+  "private_ytd_yoy": -11.4,
+  "infra_ytd_yoy": -5.1,
+  "manufacturing_ytd_yoy": -2.9,
+  "gdp_q3_yoy": 4.6,
+  "unemp_oct": 5.1,
+  "politburo": "2026-12-07 定调 2027 年经济工作"
+ },
+ "event": {
+  "fed_dec_25bp_odds": 94.3,
+  "fed_dec_50bp_odds": 5.7,
+  "core_pce_oct": 3.3,
+  "vix": 22.37
+ },
+ "vix": 22.37
+}
