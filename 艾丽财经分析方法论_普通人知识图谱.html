@@ -122,6 +122,14 @@
   }
   .daily-card-header{border-bottom:2px solid var(--line);padding-bottom:10px;margin-bottom:12px;}
   .daily-date{display:inline-block;font-size:12px;font-weight:700;color:#fff;background:var(--red);padding:2px 10px;border-radius:10px;}
+  .kmap{background:#fff;border:1px solid var(--line);border-top:5px solid var(--green);border-radius:10px;padding:16px;margin:18px 0;}
+  .kmap h3{font-size:16px;color:var(--green);margin-bottom:6px;}
+  .kmap h4{font-size:14px;color:var(--green);margin:14px 0 6px;padding-left:9px;border-left:3px solid var(--amber);}
+  .kmap p{font-size:13.5px;margin-bottom:8px;text-align:justify;}
+  .layer-table{width:100%;border-collapse:collapse;font-size:12.5px;margin:6px 0 4px;}
+  .layer-table th{background:var(--green-soft);color:var(--green);padding:5px 7px;text-align:left;font-weight:600;border-bottom:1px solid #cfe3da;}
+  .layer-table td{padding:5px 7px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.55;}
+  .layer-table td:first-child{white-space:nowrap;font-weight:700;color:var(--green);width:64px;}
   .daily-title{margin:8px 0 8px;font-size:18px;color:var(--green);}
   .daily-symbols{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;}
   .symbol-chip{
@@ -539,6 +547,7 @@
   <div class="step"><div class="snum">5</div><div class="sbody"><b>时间窗口：</b>下一个关键节点是哪天？（议息 / 选举 / 会议 / 数据公布）</div></div>
   <div class="step"><div class="snum">6</div><div class="sbody"><b>普通人应对：</b>这件事跟我的工资 / 房贷 / 存款 / 黄金 / 油价有什么关系？（只讲"会影响到什么"）</div></div>
   <blockquote class="gold">"每天遇到一个新闻，按这六步填一遍，3 分钟。"</blockquote>
+  <p style="font-size:13.5px;color:var(--muted);margin-top:8px;"><strong>⚠️ 边界（2026-12-08 补）：</strong>六步只是第 8 章，<strong>不是全部方法论</strong>。日更卡片在这六步之外，还必须挂第 2 章（全景图节点）、第 3 章（八大主题归属）、第 4 章（操盘手四象限）、第 5 章（七层滤镜 L1–L7）、第 6 章（变量演化 🟢🟠🔴）、第 7 章（金句类比）。细则见第 11 章 J1–J4——<strong>缺任何一块，卡片就只是“六步填空题”，不是她的方法。</strong></p>
 </section>
 
 <!-- ============ 9 案例库 ============ -->
@@ -805,7 +814,7 @@
   </article>
 
   <!-- 案例 L：2026-12-08 -->
-  <article class="daily-card" data-date="2026-12-08" data-symbols="政治局会议,中央经济工作会议,以进促稳,积极有为,财政政策有效性,投资止跌回稳,固定资产投资,房地产投资,资本市场稳市机制,特斯拉,SpaceX,并购,换股,AI资本开支,光模块,CPO,65%美国含量,美联储,核心PCE,CPI,黄金,原油,霍尔木兹,恒生科技">
+  <article class="daily-card" data-date="2026-12-08" data-symbols="美联储,美债,长端利率(10Y),美元指数,黄金,原油,霍尔木兹海峡,AI叙事/英伟达,华尔街,新兴市场资本,中国政策周期,地方财政化债,房地产制度">
     <header class="daily-card-header">
       <span class="daily-date">📅 2026-12-08</span>
       <h3 class="daily-title">📊 案例 L：政策给了“积极有为”，市场还了 4489 亿缩量；史上最大并购告吹——AI 的“换股货币”先破发了</h3>
@@ -1539,6 +1548,17 @@
     &lt;div class="step step-5"&gt;&lt;h4&gt;⑤ 时间窗口&lt;/h4&gt;&lt;p&gt;...&lt;/p&gt;&lt;/div&gt;
     &lt;div class="step step-6"&gt;&lt;h4&gt;⑥ 普通人影响&lt;/h4&gt;&lt;p&gt;...&lt;/p&gt;&lt;/div&gt;
   &lt;/div&gt;
+  &lt;!-- 必填：知识图谱挂载（J1–J4） --&gt;
+  &lt;div class="kmap"&gt;
+    &lt;h3&gt;知识图谱挂载（第 2 / 3 / 4 / 5 / 6 / 7 章）&lt;/h3&gt;
+    &lt;h4&gt;① 七层滤镜表（L1–L7 × 每个事件）&lt;/h4&gt;
+    &lt;table class="layer-table"&gt;...&lt;/table&gt;
+    &lt;h4&gt;② 操盘手四象限四问&lt;/h4&gt;&lt;p&gt;...&lt;/p&gt;
+    &lt;h4&gt;③ 八大主题归属&lt;/h4&gt;&lt;p&gt;...&lt;/p&gt;
+    &lt;h4&gt;④ 变量演化核对（🟢/🟠/🔴/🟡）&lt;/h4&gt;&lt;p&gt;...&lt;/p&gt;
+    &lt;h4&gt;⑤ 金句（每句挂当日数字）&lt;/h4&gt;&lt;p&gt;...&lt;/p&gt;
+    &lt;h4&gt;⑥ 全景图节点（data-symbols 用真实 node name）&lt;/h4&gt;&lt;p&gt;...&lt;/p&gt;
+  &lt;/div&gt;
 &lt;/article&gt;</code></pre>
     <p style="font-size:13px;color:var(--muted);">step-1~6 左边框已预定义配色：绿 / 琥珀 / 橙 / 砖红 / 紫灰 / 蓝灰（紫灰仅边框小面积点缀）。</p>
 
@@ -1565,7 +1585,7 @@
     <h3>C. 力导向图联动高亮</h3>
     <ul style="font-size:14px;">
       <li>当日卡片的 <code>data-symbols</code> 属性里列出激活的变量名（节点 name）。</li>
-      <li>主文件力导向图保持<strong>静态 26 节点 34 边</strong>，不每天重渲染。</li>
+      <li>主文件力导向图保持<strong>静态 29 节点 37 边</strong>，不每天重渲染。</li>
       <li>可选：主 HTML 顶部 JS 读 URL 参数 <code>?highlight=美联储,黄金</code>，被高亮节点放大 1.5 倍+琥珀色发光阴影（itemStyle 里按条件判断）。</li>
       <li>每日卡片里可单独放一个"当日激活子图"小图（只画激活节点+它们之间的边），避免主图每天重渲染。</li>
     </ul>
@@ -1613,6 +1633,17 @@
       <li style="color:var(--muted);font-size:13px;">⚠️ 边界：愚人文章写中国国内宏观，我们日更主线是全球热点。不要每天硬把全球事件往中国穷人身上扯；街角信号是独立观察框，全球传导链里加"最先被冻住的是谁"这一问即可。</li>
     </ul>
 
+    <h3>J. 2026-12-08 升级：把知识图谱第 3–7 章挂进每日卡片（J1–J4）</h3>
+    <p style="font-size:14px;color:var(--green);"><strong>背景</strong>：用户指出"日更内容没有完全包含知识图谱"。核查结果——9 章里卡片只用了第 8 章（六步）+ F/G/H/I 增补，第 3/4/5/6/7 章（八大主题、四象限、七层滤镜、变量演化、金句）从未进过卡片，第 2 章节点标注也基本失效（<code>data-symbols</code> 填的多是行情词与政策词，26 词里只有 3 个能在图上对上名字）。以下从 12-08 起强制执行。</p>
+    <ul style="font-size:14px;">
+      <li><strong>J1. 七层滤镜表（第 5 章）必做。</strong>每个事件在卡片里走一格 L1→L7 的三列表（层 / 事件一 / 事件二）。<strong>规矩：</strong>L2 只写"对不上的数字"（太整齐、太适时、买卖同罚、零规模），L3 只写"金融史里演过哪一次"，<strong>类比是类比，不是证据</strong>，不得用历史类比替代当期数据。</li>
+      <li><strong>J2. 操盘手四象限（第 4 章）必做四问</strong>——谁选他上台（政治周期）／他欠谁的人情（债务约束）／谁得利（利益集团）／他过去赢过哪场仗（履历）。<strong>四问都要落到当日具体数字上</strong>（交卷时点、负债率、涨跌名单、历史手法），禁止写成泛论。</li>
+      <li><strong>J3. 变量演化核对（第 6 章）+ 主题归属（第 3 章）必做。</strong>九个变量逐条表态，只允许 🟢坚持／🟠升级／🔴翻转／🟡待观察 四档，<strong>而且要允许写"本日无变化"</strong>——不许为了版面把日常读数升格成翻转。主题归属写明今天的事件落在哪几个主题格子里，并说明"原先判断有没有被回应、回应了几成"。</li>
+      <li><strong>J4. 节点标注必须用图内真实 name + 金句至少一条（第 7 章）。</strong><code>data-symbols</code> 只许填节点 name（第 11 章 C 已定义），<strong>填行情词/政策词等于没开联动高亮</strong>；金句用她的类比句式，<strong>每句后面必须挂当日数字</strong>，否则是空话。</li>
+      <li><strong>配套结构改动（2026-12-08）：</strong>原 26 节点图缺"中国政策周期／地方财政／房地产制度"，<strong>政策文件型事件在全景图上无点可落</strong>。已补 3 节点 3 边 → <strong>29 节点 37 边</strong>（地方财政化债→中国政策周期、中国政策周期→房地产制度、中国政策周期→美元指数）。</li>
+      <li><strong>卡片位置固定：</strong><code>&lt;div class="kmap"&gt;</code> 放在 F2 区块之后、<code>.self-check</code> 之前，六个小节固定为 ①七层滤镜表 ②四象限 ③主题归属 ④变量演化 ⑤金句 ⑥节点与结构。</li>
+    </ul>
+
     <h3>E. 每日 cron 调用清单（伪代码）</h3>
     <pre><code>每天早 8:00 cron 触发：
 1. seed_finance_lookup 拉 10 个宏观指标 → 存 daily/macro_snapshot.json
@@ -1652,7 +1683,7 @@
 </main>
 
 <script>
-// ============ ECharts 力导向图（保持 26 节点 34 边静态） ============
+// ============ ECharts 力导向图（保持 29 节点 37 边静态） ============
 (function(){
   var chartDom = document.getElementById('graph');
   var myChart = echarts.init(chartDom);
@@ -1687,7 +1718,10 @@
     {name:'M2-M1剪刀差4.7%', category:4, symbolSize:28},
     {name:'美国黄金重估(1100亿→1万亿+)', category:4, symbolSize:30},
     {name:'日本巴菲特商社(蓄水池→爆雷点)', category:4, symbolSize:30},
-    {name:'CIPS vs SWIFT(补充非替代)', category:4, symbolSize:28}
+    {name:'CIPS vs SWIFT(补充非替代)', category:4, symbolSize:28},
+    {name:'中国政策周期', category:4, symbolSize:44},
+    {name:'地方财政化债', category:4, symbolSize:34},
+    {name:'房地产制度',   category:4, symbolSize:32}
   ];
 
   var links = [
@@ -1724,7 +1758,10 @@
     {source:'黄金', target:'美国黄金重估(1100亿→1万亿+)', label:{formatter:'隐藏大招'}},
     {source:'日元', target:'日本巴菲特商社(蓄水池→爆雷点)', label:{formatter:'从蓄水池→潜在爆雷点'}},
     {source:'美元指数', target:'CIPS vs SWIFT(补充非替代)', label:{formatter:'CIPS是补充不是替代'}},
-    {source:'M2货币空转(340万亿)', target:'新兴市场资本', label:{formatter:'中国支线联动'}}
+    {source:'M2货币空转(340万亿)', target:'新兴市场资本', label:{formatter:'中国支线联动'}},
+    {source:'地方财政化债', target:'中国政策周期', label:{formatter:'额度见底→只能讲“有效”'}},
+    {source:'中国政策周期', target:'房地产制度', label:{formatter:'定调→制度落地'}},
+    {source:'中国政策周期', target:'美元指数', label:{formatter:'政策差→汇率'}}
   ];
 
   // 支持 ?highlight=美联储,黄金 动态高亮
