@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>2026-12-11 日更 · CPI 四项全符合预期，美股跌了 1500 点；A 股放量 2455 亿，涨停却从 110 只掉到 62 只</title>
+<style>
+  :root{
+    --green:#1d4d3f;--green-soft:#e8f1ed;--teal:#0e7490;--teal-soft:#e0f2f7;
+    --amber:#d97706;--amber-soft:#fef3c7;--red:#b91c1c;--red-soft:#fee2e2;
+    --line:#e5e7eb;--muted:#6b7280;--card:#fafaf9;--bg:#f5f5f4;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:#1f2937;line-height:1.7;padding:16px;max-width:860px;margin:0 auto;}
+  .daily-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px;margin-bottom:18px;box-shadow:0 1px 3px rgba(0,0,0,0.04);}
+  .daily-card-header{border-bottom:2px solid var(--line);padding-bottom:12px;margin-bottom:14px;}
+  .daily-date{display:inline-block;font-size:12px;font-weight:700;color:#fff;background:var(--green);padding:2px 12px;border-radius:10px;}
+  .daily-title{margin:10px 0 8px;font-size:20px;color:var(--green);line-height:1.45;}
+  .daily-symbols{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;}
+  .symbol-chip{font-size:11.5px;background:var(--green-soft);color:var(--green);padding:3px 9px;border-radius:10px;}
+  .back-link,.prev-link{display:inline-block;font-size:12.5px;color:var(--green);text-decoration:none;background:#fff;border:1px solid var(--line);padding:5px 12px;border-radius:8px;margin-bottom:10px;}
+  .prev-link{float:right;}
+  .macro-snapshot{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0 16px;}
+  .macro-snapshot th{background:var(--green);color:#fff;padding:6px 8px;text-align:left;font-weight:600;}
+  .macro-snapshot td{padding:5px 8px;border-bottom:1px solid var(--line);}
+  .tag-red{color:var(--red);font-weight:600;}
+  .tag-green{color:var(--green);font-weight:600;}
+  .tag-amber{color:var(--amber);font-weight:600;}
+  .market-pricing{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 8px 8px 0;padding:12px 14px;margin:12px 0;font-size:13.5px;}
+  .street-signal{background:var(--amber-soft);border-left:4px solid var(--amber);border-radius:0 8px 8px 0;padding:12px 14px;margin:12px 0;font-size:13.5px;}
+  .market-pricing h4,.street-signal h4{font-size:14px;margin-bottom:6px;}
+  .step{margin:18px 0;padding-bottom:6px;border-bottom:1px dashed var(--line);}
+  .step h4{font-size:15px;color:var(--green);margin-bottom:8px;padding-left:9px;border-left:3px solid var(--amber);}
+  .step p{font-size:14px;margin-bottom:10px;text-align:justify;}
+  .review-box{background:var(--red-soft);border-left:4px solid var(--red);border-radius:0 8px 8px 0;padding:12px 14px;margin:12px 0;font-size:13.5px;}
+  .review-box h4{font-size:14px;color:var(--red);margin-bottom:6px;}
+  .watch{background:#fffbeb;border:1px solid #f3d9a8;border-left:5px solid var(--amber);border-radius:8px;padding:12px 14px;margin:16px 0;font-size:14px;}
+  .inflation-box{background:var(--green-soft);border:1px solid #cfe3da;border-radius:10px;padding:14px 16px;margin:16px 0;}
+  .inflation-box h3{font-size:15px;color:var(--green);margin-bottom:8px;}
+  .inflation-box .q{font-size:13.5px;margin-bottom:9px;}
+  .self-check{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:16px 0;}
+  .self-check h3{font-size:15px;color:var(--green);margin-bottom:8px;}
+  .self-check table{width:100%;border-collapse:collapse;font-size:12.5px;}
+  .self-check th{background:var(--green);color:#fff;padding:6px 8px;text-align:left;}
+  .self-check td{padding:6px 8px;border-bottom:1px solid var(--line);}
+  .footnote{font-size:11.5px;color:var(--muted);line-height:1.65;margin-top:16px;padding-top:12px;border-top:1px solid var(--line);}
+  .event-tag{display:inline-block;font-size:11px;background:var(--red);color:#fff;padding:1px 8px;border-radius:8px;margin-right:6px;vertical-align:1px;}
+  .kmap{background:#fff;border:1px solid var(--line);border-top:5px solid var(--green);border-radius:10px;padding:16px;margin:18px 0;}
+  .kmap h3{font-size:16px;color:var(--green);margin-bottom:4px;}
+  .kmap .knote{font-size:12.5px;color:var(--muted);margin-bottom:12px;line-height:1.6;}
+  .kmap h4{font-size:14px;color:var(--green);margin:14px 0 6px;padding-left:9px;border-left:3px solid var(--amber);}
+  .kmap p{font-size:13.5px;margin-bottom:8px;text-align:justify;}
+  .layer-table{width:100%;border-collapse:collapse;font-size:12.5px;margin:6px 0 4px;}
+  .layer-table th{background:var(--green-soft);color:var(--green);padding:5px 7px;text-align:left;font-weight:600;border-bottom:1px solid #cfe3da;}
+  .layer-table td{padding:5px 7px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.55;}
+  .layer-table td:first-child{white-space:nowrap;font-weight:700;color:var(--green);width:64px;}
+  .layer-table td:nth-child(2){width:52%;}
+  .ledger{background:#fff7ed;border:2px solid var(--amber);border-radius:10px;padding:14px 16px;margin:16px 0;}
+  .ledger h3{font-size:15px;color:#92400e;margin-bottom:8px;}
+  .ledger table{width:100%;border-collapse:collapse;font-size:12.5px;margin-top:6px;}
+  .ledger th{background:#f59e0b;color:#fff;padding:6px 8px;text-align:left;}
+  .ledger td{padding:6px 8px;border-bottom:1px solid #f3d9a8;vertical-align:top;}
+  @media(max-width:640px){body{padding:10px;} .daily-card{padding:14px;} .daily-title{font-size:17.5px;} .macro-snapshot{font-size:12px;} .ledger{font-size:12.5px;}}
+</style>
+</head>
+<body>
