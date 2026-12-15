@@ -1,0 +1,192 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>判断台账 · 可回验清单</title>
+<style>
+:root{--g:#0f3d2e;--g2:#1a5541;--a:#b8860b;--a2:#e0a33e;--r:#a63a2a;--p:#faf7ef;--i:#22302a;--y:#6b7a72}
+*{box-sizing:border-box}
+body{margin:0;background:var(--p);color:var(--i);font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.75}
+.wrap{max-width:1080px;margin:0 auto;padding:36px 20px 80px}
+header{border-left:8px solid var(--g);padding:6px 0 6px 18px;margin-bottom:8px}
+.kicker{font-size:12px;letter-spacing:.18em;color:var(--a);font-weight:700}
+h1{font-size:30px;margin:6px 0 8px;color:var(--g)}
+.sub{color:#68786f;font-size:14px;margin:0}
+.score{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:26px 0 8px}
+.score>div{background:#fff;border:1px solid #e6e0cf;border-top:4px solid var(--g);border-radius:10px;padding:14px 16px}
+.score .n{display:block;font-size:30px;font-weight:800;color:var(--g);line-height:1.15}
+.score .l{display:block;font-size:12px;color:#77857c;letter-spacing:.06em}
+.score .g{border-top-color:var(--g2)}.score .g .n{color:var(--g2)}
+.score .r{border-top-color:var(--r)}.score .r .n{color:var(--r)}
+.score .y{border-top-color:var(--a)}.score .y .n{color:var(--a)}
+h2{font-size:18px;margin:38px 0 12px;color:var(--g);padding-bottom:6px;border-bottom:2px solid #e6e0cf}
+h2 span{color:var(--a);font-size:12px;letter-spacing:.12em;margin-left:10px;font-weight:600}
+.card{background:#fff;border:1px solid #e6e0cf;border-radius:12px;padding:16px 18px;margin:12px 0}
+.card.ok{border-left:6px solid var(--g2)}
+.card.bad{border-left:6px solid var(--r);background:#fdf6f3}
+.card.wait{border-left:6px solid var(--a)}
+.top{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.tag{font-size:11px;padding:2px 9px;border-radius:20px;color:#fff;font-weight:700;letter-spacing:.06em}
+.tag.ok{background:var(--g2)}.tag.bad{background:var(--r)}.tag.wait{background:var(--a2)}
+.id{font-family:ui-monospace,monospace;font-size:11px;color:#9aa8a0}
+.src{font-size:12px;color:#7a887f}
+.claim{font-size:16px;font-weight:600;margin:4px 0 10px;color:#1e2c26}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+td{padding:6px 8px;vertical-align:top;border-top:1px dashed #eee6d5}
+td.k{width:150px;color:#7a887f;white-space:nowrap}
+.lesson{margin:10px 0 0;padding:9px 12px;background:#fff8e9;border-left:3px solid var(--a);font-size:13px;color:#6a4b12;border-radius:0 6px 6px 0}
+.qt{width:100%;border-collapse:collapse;font-size:13px;background:#fff;border:1px solid #e6e0cf;border-radius:10px;overflow:hidden}
+.qt th{background:var(--g);color:#fff;font-weight:600;padding:9px 10px;text-align:left;font-size:12px;letter-spacing:.05em}
+.qt td{padding:9px 10px;border-top:1px solid #f0ead9;vertical-align:top}
+.qt tr.od{background:#fdf1ec}
+.dt{white-space:nowrap;font-family:ui-monospace,monospace;font-size:12px;color:var(--g)}
+.dt small{display:block;color:var(--a);font-size:10px;font-family:inherit}
+.mini{display:inline-block;font-size:10px;background:#f0ece0;color:#6d7a72;padding:1px 6px;border-radius:4px;margin-right:6px}
+.th{font-size:12.5px;color:#4c5c53}
+ul.rl{background:#fff;border:1px solid #e6e0cf;border-radius:10px;padding:16px 18px 16px 36px;font-size:13.5px;margin:0}
+ul.rl li{margin:5px 0}
+footer{margin-top:44px;padding-top:14px;border-top:1px solid #e6e0cf;font-size:12px;color:#8a978f}
+.big{background:var(--g);color:#f7f3e7;border-radius:12px;padding:16px 20px;margin:22px 0 0;font-size:14px}
+.big b{color:var(--a2)}
+</style></head><body><div class="wrap">
+<header><div class="kicker">判断台账 · 可回验清单</div>
+<h1>说出去的话，要能被自己抓回来</h1>
+<p class="sub">每条判断都带“什么时候验、什么算错”。到期就结账，错了写明错在哪一类。更新：2026-12-15</p></header>
+
+<div class="score">
+  <div><span class="n">5</span><span class="l">已结账</span></div>
+  <div class="g"><span class="n">2</span><span class="l">判对</span></div>
+  <div class="r"><span class="n">3</span><span class="l">判错</span></div>
+  <div><span class="n">40%</span><span class="l">命中率</span></div>
+  <div><span class="n">8</span><span class="l">在验队列</span></div>
+  <div class="y"><span class="n">0</span><span class="l">已逾期未结</span></div>
+</div>
+
+<div class="big">今天结的五条里错了三条。<b>命中率 40%</b>，这个数字不好看，但它是真的——所以它有用。</div>
+<h2>一 · 今日结账：哪几条被打回来了<span>已填实测值</span></h2>
+
+<div class="card ok">
+  <div class="top"><span class="tag ok">成立</span><span class="id">E-1215-02</span><span class="src">艾丽卡片 · 同日</span></div>
+  <p class="claim">“缩量普涨只说明'认不会更差'，不构成'就此向上'”</p>
+  <table>
+    <tr><td class="k">当时成立的条件</td><td>12-15 成交继续缩、下跌家数显著扩大</td></tr>
+    <tr><td class="k">当时承认会错的条件</td><td>12-15 放量上行、涨跌家数比继续改善</td></tr>
+    <tr><td class="k">实测（2026-12-15）</td><td>12-15 成交 13515 亿（再缩 1380 亿）；2143 涨 / 3260 跌 / 175 平；涨停 41、跌停 42；沪指 −0.14%、科创50 +0.80%。</td></tr>
+    <tr><td class="k">判定</td><td><b>缩量 + 下跌家数反超，'结构行情、指数被按住'成立。</b></td></tr>
+  </table>
+  <p class="lesson"><b>错在哪：</b>判'是不是向上'要用涨跌家数与量能两个维度同时看，单看指数会被权重骗。这条保留为固定句式。</p>
+</div>
+
+<div class="card ok">
+  <div class="top"><span class="tag ok">成立</span><span class="id">E-1215-01</span><span class="src">艾丽卡片 · 同日</span></div>
+  <p class="claim">“汽车股涨停涨的是税制，不是需求（交叉项检验）”</p>
+  <table>
+    <tr><td class="k">当时成立的条件</td><td>汽车零售额明显走弱（负增长），而汽车股当日涨停潮</td></tr>
+    <tr><td class="k">当时承认会错的条件</td><td>汽车零售额正增长且加速</td></tr>
+    <tr><td class="k">实测（2026-12-15）</td><td>11月汽车类零售额 3471 亿、同比 −20.5%（1-11月 −16.0%）；12-14 汽车板块 +2.27%、长城/海马涨停。</td></tr>
+    <tr><td class="k">判定</td><td><b>销量端大幅负增长与股价涨停同时出现，税制预期而非需求被证实。</b></td></tr>
+  </table>
+  <p class="lesson"><b>错在哪：</b>这条是全期唯一被数据正面验证的判断，原因是我给它配了一个'独立于叙事的交叉项'（汽车零售额单项），而不是只写方向。以后每期至少留一条这种可用单一分项打勾的交叉项。</p>
+</div>
+
+<div class="card bad">
+  <div class="top"><span class="tag bad">不成立</span><span class="id">E-1214-03</span><span class="src">艾丽卡片 · 1日</span></div>
+  <p class="claim">“科创 50 能守住 1348”</p>
+  <table>
+    <tr><td class="k">当时成立的条件</td><td>12-14 收盘 ≥1348</td></tr>
+    <tr><td class="k">当时承认会错的条件</td><td>12-14 收盘 <1348</td></tr>
+    <tr><td class="k">实测（2026-12-14）</td><td>12-14 收 1333.12（−1.1%）；12-15 反弹至 1343.8（+0.80%），仍未收复 1348。</td></tr>
+    <tr><td class="k">判定</td><td><b>当日破位，次日反弹不足，关口失守已确认。</b></td></tr>
+  </table>
+  <p class="lesson"><b>错在哪：</b>这条是'观察项'被我自己写成了'预测项'。观察项应当写成'若破 1348 则说明X'，而不是'能守住'。句式错误会让观察项背上预测的账。</p>
+</div>
+
+<div class="card bad">
+  <div class="top"><span class="tag bad">不成立</span><span class="id">E-1214-02</span><span class="src">艾丽卡片 · 1日</span></div>
+  <p class="claim">“沪深两市成交额能守住 1.5 万亿”</p>
+  <table>
+    <tr><td class="k">当时成立的条件</td><td>12-14 收盘 ≥15000 亿</td></tr>
+    <tr><td class="k">当时承认会错的条件</td><td>12-14 收盘 <15000 亿</td></tr>
+    <tr><td class="k">实测（2026-12-14）</td><td>12-14 收盘 14895.46 亿（1.4895 万亿），差 104.5 亿；12-15 进一步缩至 13515 亿（缩 1380 亿）。</td></tr>
+    <tr><td class="k">判定</td><td><b>未守住，缺口 0.7%，且次日继续缩量，不是偶然。</b></td></tr>
+  </table>
+  <p class="lesson"><b>错在哪：</b>我给了'1.5 万亿'这个整数关口，但当日量能已在 1.49 万亿附近贴边——阈值贴着现状设，等于把'可能'写成'能'。以后贴边阈值一律下调 2% 作为安全边际，或直接改写成区间。</p>
+</div>
+
+<div class="card bad">
+  <div class="top"><span class="tag bad">不成立</span><span class="id">E-1214-01</span><span class="src">艾丽卡片 · 1日</span></div>
+  <p class="claim">“A股'消费接力'成立：上周五消费涨停潮是资金回流，不是一日游”</p>
+  <table>
+    <tr><td class="k">当时成立的条件</td><td>12-15 10:00 社零 ≥4.0% 且消费板块不回落</td></tr>
+    <tr><td class="k">当时承认会错的条件</td><td>12-15 10:00 社零 ≤3.0%</td></tr>
+    <tr><td class="k">实测（2026-12-15）</td><td>11月社零 44096 亿、同比 +0.5%（10月 +0.4%）；除汽车外 +2.8%，汽车类 −20.5%；固投 1-11 月 −8.9%。12-15 消费板块平均涨跌 −1.20%（同花顺消费 885 只）。</td></tr>
+    <tr><td class="k">判定</td><td><b>证伪条件触发：社零 0.5% 远低于 3.0% 阈值，消费板块当日回落 1.20%。'接力'不成立。</b></td></tr>
+  </table>
+  <p class="lesson"><b>错在哪：</b>这里要分清两件事：我当天的证伪条件写对了（社零≤3.0% 即作废），所以 12-15 一开盘就能立刻结账——机制是对的，缺的是'到点回来结'的动作。错的是主线押反：在已知 10 月社零只有 +0.4% 的前提下，我还给'周末五份表态'加了一层'情绪红利＝接力'的帽子，让叙事压过了手里已有的数据。以后凡'政策表态类'事件，先看当期硬数据的基数，再决定要不要用'接力'这种词。</p>
+</div>
+<h2>二 · 在验队列：还没到日子的<span>按验证日排序</span></h2>
+<table class="qt"><tr><th>验证日</th><th>判断</th><th>算对的条件</th><th>算错的条件</th></tr>
+
+<tr class="">
+  <td class="dt">2026-12-16<small>T+1</small></td>
+  <td><span class="mini">艾丽卡片</span>Anthropic 解禁（3.03 亿股）若跌超 5%，说明'AI 的钱在退'</td>
+  <td class="th">12-15 收盘跌幅 >5%</td>
+  <td class="th">12-15 收盘不跌或上涨</td>
+</tr>
+
+<tr class="">
+  <td class="dt">2026-12-17<small>T+2</small></td>
+  <td><span class="mini">艾丽卡片</span>12-16 美国 11 月 PPI 与零售双双弱于预期，1 月加息 82%–85% 的定价会松一格</td>
+  <td class="th">两项均低于预期，且加息概率回落至 80% 以下</td>
+  <td class="th">任一项超预期，加息概率升至 88% 以上</td>
+</tr>
+
+<tr class="">
+  <td class="dt">2026-12-19<small>T+4</small></td>
+  <td><span class="mini">艾丽卡片</span>12-18 日银加息且日元升破 160，套息交易反向，美元先跌、黄金先弹</td>
+  <td class="th">加息落地且 USDJPY <160</td>
+  <td class="th">加息落地但 USDJPY 仍在 161 上方</td>
+</tr>
+
+<tr class="">
+  <td class="dt">2026-12-31<small>T+16</small></td>
+  <td><span class="mini">艾丽卡片</span>2027 年预算文件会写明消费税下划地方的比例；写了才是制度性，不写仍是试点性</td>
+  <td class="th">文件出现下划比例或分成口径</td>
+  <td class="th">文件仅提'后移征收'，不提分成</td>
+</tr>
+
+<tr class="">
+  <td class="dt">2027-02-28<small>T+75</small></td>
+  <td><span class="mini">艾丽卡片</span>消费税后移生效后，终端指导价会变（厂家不再垫税，现金流前移）</td>
+  <td class="th">2027-01 起同款指导价下调或优惠扩大</td>
+  <td class="th">指导价不变且终端折扣收窄</td>
+</tr>
+
+<tr class="">
+  <td class="dt">2027-03-31<small>T+106</small></td>
+  <td><span class="mini">老仇第36期</span>AI 资本开支已达经营现金流 115%，2027Q1 起融资条件收紧会先打到二线算力商</td>
+  <td class="th">2027Q1 至少一家二线算力商下调指引或融资失败</td>
+  <td class="th">全部上调指引且融资顺利</td>
+</tr>
+
+<tr class="">
+  <td class="dt">2027-06-30<small>T+197</small></td>
+  <td><span class="mini">老仇第36期</span>2027-06-30 时限前，'退平台未退'会在中西部弱资质平台集中暴露（利差先走阔）</td>
+  <td class="th">陕青滇等弱资质利差走阔 >20bp 或出现公开违约/重组</td>
+  <td class="th">利差收敛且名单如期清零</td>
+</tr>
+
+<tr class="">
+  <td class="dt">2027-12-31<small>T+381</small></td>
+  <td><span class="mini">老仇第36期</span>美联储 2027 年再加 2 次、终点 4.50–4.75%，'降息门槛高、上半年加下半年停'</td>
+  <td class="th">2027 全年加息 ≥2 次且年末利率 ≥4.50%</td>
+  <td class="th">2027 全年加息 ≤1 次或转向降息</td>
+</tr>
+</table>
+<h2>三 · 台账铁律：防止“慢慢跑丢”<span>规则先于结论</span></h2>
+<ul class="rl"><li>R1 无验证日期不入档：任何判断句必须写明 verify_on（到日）与 fail_if（什么情况下算我错）。</li>
+<li>R2 到期必结账：verify_on 当天或次日，必须填 actual 与 verdict，不许以'待观察'拖延超过 2 个交易日。</li>
+<li>R3 结论只许两种：成立 / 不成立；含糊其辞的'部分成立'必须拆成两条，各自可判。</li>
+<li>R4 错了不许改口径：原文 claim 永久保留，只能在 lesson 里写清错在哪一类。</li>
+<li>R5 每期新判断登记不少于 3 条，季度判断（老仇侧）不得少于 2 条。</li></ul>
+<footer>台账文件：ledger.json ｜ 生成脚本：build_ledger.py ｜ 到期核验：python3 verify.py<br>
+本页由脚本生成，手改 HTML 会在下次生成时被覆盖——要改判断，改 ledger.json 的 actual / verdict 字段。</footer>
+</div></body></html>
