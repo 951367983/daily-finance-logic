@@ -52,16 +52,64 @@ footer{margin-top:44px;padding-top:14px;border-top:1px solid #e6e0cf;font-size:1
 <p class="sub">每条判断都带“什么时候验、什么算错”。到期就结账，错了写明错在哪一类。更新：2026-12-15</p></header>
 
 <div class="score">
-  <div><span class="n">5</span><span class="l">已结账</span></div>
-  <div class="g"><span class="n">2</span><span class="l">判对</span></div>
-  <div class="r"><span class="n">3</span><span class="l">判错</span></div>
-  <div><span class="n">40%</span><span class="l">命中率</span></div>
-  <div><span class="n">15</span><span class="l">在验队列</span></div>
+  <div><span class="n">9</span><span class="l">已结账</span></div>
+  <div class="g"><span class="n">3</span><span class="l">判对</span></div>
+  <div class="r"><span class="n">6</span><span class="l">判错</span></div>
+  <div><span class="n">33%</span><span class="l">命中率</span></div>
+  <div><span class="n">16</span><span class="l">在验队列</span></div>
   <div class="y"><span class="n">0</span><span class="l">已逾期未结</span></div>
 </div>
 
-<div class="big">今天结的五条里错了三条。<b>命中率 40%</b>，这个数字不好看，但它是真的——所以它有用。</div>
+<div class="big">今天结的五条里错了三条。<b>命中率 33%</b>，这个数字不好看，但它是真的——所以它有用。</div>
 <h2>一 · 今日结账：哪几条被打回来了<span>已填实测值</span></h2>
+
+<div class="card ok">
+  <div class="top"><span class="tag ok">成立</span><span class="id">E-OPS-1216-01</span><span class="src">流程自查 · 日级</span></div>
+  <p class="claim">“老仇评价事件位固定 5 件，章节不少于 18 个 h2；撑不起的位置写“本日无新增”，不得删栏或减事件位”</p>
+  <table>
+    <tr><td class="k">当时成立的条件</td><td>第 38 期事件位 = 5 件，且 h2 ≥ 18，无自行删减章节</td></tr>
+    <tr><td class="k">当时承认会错的条件</td><td>第 38 期事件位 < 5 件，或 h2 < 18，或未经用户同意缩减任何既定栏目</td></tr>
+    <tr><td class="k">实测（2026-12-17）</td><td>第 38 期（2026-12-17）：事件位 = 5 件（AI 三年赤字 / 一级市场估值下修 / 中性利率 3.4% / 曲线平坦化 / 中国稳市机制入列），h2 = 18 个（一至十八），无删栏；门禁重合率 21.4%（≤40%）。</td></tr>
+    <tr><td class="k">判定</td><td><b>成立。口径承诺按期兑现：5 件事件位、18 节全骨架、未自行缩减任何既定栏。</b></td></tr>
+  </table>
+  <p class="lesson"><b>错在哪：</b>流程类承诺同样要可验证，这次证明有效——把「不能随便减栏」写成带 verify_on 的台账条目后，第 38 期就不会再滑回 2 件。这套做法以后对所有「口径类」承诺都适用。</p>
+</div>
+
+<div class="card bad">
+  <div class="top"><span class="tag bad">不成立</span><span class="id">E-1216-02</span><span class="src">艾丽卡片 · 同日</span></div>
+  <p class="claim">“A 股'结构行情'延续：12-16 成交继续缩量、消费板块不翻红”</p>
+  <table>
+    <tr><td class="k">当时成立的条件</td><td>成交 <=13515 亿 且 消费板块仍下跌</td></tr>
+    <tr><td class="k">当时承认会错的条件</td><td>放量站上 3700 且消费板块翻红</td></tr>
+    <tr><td class="k">实测（2026-12-16）</td><td>12-16 两市成交 14017 亿（较 13515 亿放量 502 亿）、涨 1513/跌 3944、赚钱效应 27.73%；消费类（美容护理 −2.94%、社服 −2.19%、商贸零售 −2.19%）继续下跌，但上证 3622.14 未站上 3700。</td></tr>
+    <tr><td class="k">判定</td><td><b>不成立。claim 的核心一句是「成交继续缩量」，实际是放量 502 亿；「消费板块不翻红」这半句成立。两个子句方向不同，整条按 R3 判不成立。</b></td></tr>
+  </table>
+  <p class="lesson"><b>错在哪：</b>这就是复合判断没拆条的代价：一条里塞了「量能」和「板块」两个不同方向的条件，结果一半对一半错，结账时只能整条判错，损失了另一半的信息价值。以后一条判断只允许一个可数指标；要写两个，就拆成两条各自带 fail_if。</p>
+</div>
+
+<div class="card bad">
+  <div class="top"><span class="tag bad">不成立</span><span class="id">E-1215-04</span><span class="src">艾丽卡片 · 2日</span></div>
+  <p class="claim">“12-16 美国 11 月 PPI 与零售双双弱于预期，1 月加息 82%–85% 的定价会松一格”</p>
+  <table>
+    <tr><td class="k">当时成立的条件</td><td>两项均低于预期，且加息概率回落至 80% 以下</td></tr>
+    <tr><td class="k">当时承认会错的条件</td><td>任一项超预期，加息概率升至 88% 以上</td></tr>
+    <tr><td class="k">实测（2026-12-17）</td><td>美国 11 月 PPI：整体环比 −0.1%、同比 5.7%（预期 6.0%）；核心环比 +0.4%（预期 0.2%，两倍）、核心同比 4.9%（10 月由 4.7% 上修）。零售环比 0.0%（符合预期）、除汽车汽油 +0.7%（预期 0.6%）、控制组 +0.7%（预期 0.4%）。1 月加息概率 82.7%（一周前 74.1%）。</td></tr>
+    <tr><td class="k">判定</td><td><b>不成立。只有整体 PPI 同比弱于预期，核心 PPI 与零售控制组均强于预期，「双双弱于预期」不成立；「定价会松一格」也未发生（82.7% 高于一周前的 74.1%）。</b></td></tr>
+  </table>
+  <p class="lesson"><b>错在哪：</b>错在把「名义数字」当「方向」：整体 PPI 同比 5.7% 低于预期 6.0%，我读成「通胀在退」，但核心环比 0.4% 是预期的两倍、10 月上修，商品与服务已经背离。这正是 I1 第一条（商品降而服务不降＝偏粘性）要防的错，我自己写的规则自己没执行。以后凡见「同比低于预期」，必须先看核心环比方向再下结论。</p>
+</div>
+
+<div class="card bad">
+  <div class="top"><span class="tag bad">不成立</span><span class="id">E-1215-03</span><span class="src">艾丽卡片 · 1日</span></div>
+  <p class="claim">“Anthropic 解禁（3.03 亿股）若跌超 5%，说明'AI 的钱在退'”</p>
+  <table>
+    <tr><td class="k">当时成立的条件</td><td>12-15 收盘跌幅 >5%</td></tr>
+    <tr><td class="k">当时承认会错的条件</td><td>12-15 收盘不跌或上涨</td></tr>
+    <tr><td class="k">实测（2026-12-16）</td><td>Anthropic 12-15 收盘 129.22（+4.88%），盘中最高 131.84 创新高，较 83 美元 IPO 价 +56%；成交约 8700 万股（10 日均量 6400 万）。解禁 3.03 亿股（174M A 类 + 129M N 类）当日未被砸盘。</td></tr>
+    <tr><td class="k">判定</td><td><b>不成立。原文写的是条件句「若跌超 5% 则 AI 的钱在退」，实际解禁首日是上涨 4.88% 且创新高，前件未发生，整条判断（AI 资金在退）不成立。</b></td></tr>
+  </table>
+  <p class="lesson"><b>错在哪：</b>我把「风险提示」写成了「预测」。条件句不是预测，它没有观点；真正该问的是「解禁 3.03 亿股这么大的供给，为什么没砸下来」——答案是被动买盘（12-21 纳入纳指 100）与 IPO 锁定期结构。以后凡写「若 X 则 Y」，必须同时给出我对 X 会/不会发生的倾向与概率，否则这条不入档。</p>
+</div>
 
 <div class="card ok">
   <div class="top"><span class="tag ok">成立</span><span class="id">E-1215-02</span><span class="src">艾丽卡片 · 同日</span></div>
@@ -74,83 +122,14 @@ footer{margin-top:44px;padding-top:14px;border-top:1px solid #e6e0cf;font-size:1
   </table>
   <p class="lesson"><b>错在哪：</b>判'是不是向上'要用涨跌家数与量能两个维度同时看，单看指数会被权重骗。这条保留为固定句式。</p>
 </div>
-
-<div class="card ok">
-  <div class="top"><span class="tag ok">成立</span><span class="id">E-1215-01</span><span class="src">艾丽卡片 · 同日</span></div>
-  <p class="claim">“汽车股涨停涨的是税制，不是需求（交叉项检验）”</p>
-  <table>
-    <tr><td class="k">当时成立的条件</td><td>汽车零售额明显走弱（负增长），而汽车股当日涨停潮</td></tr>
-    <tr><td class="k">当时承认会错的条件</td><td>汽车零售额正增长且加速</td></tr>
-    <tr><td class="k">实测（2026-12-15）</td><td>11月汽车类零售额 3471 亿、同比 −20.5%（1-11月 −16.0%）；12-14 汽车板块 +2.27%、长城/海马涨停。</td></tr>
-    <tr><td class="k">判定</td><td><b>销量端大幅负增长与股价涨停同时出现，税制预期而非需求被证实。</b></td></tr>
-  </table>
-  <p class="lesson"><b>错在哪：</b>这条是全期唯一被数据正面验证的判断，原因是我给它配了一个'独立于叙事的交叉项'（汽车零售额单项），而不是只写方向。以后每期至少留一条这种可用单一分项打勾的交叉项。</p>
-</div>
-
-<div class="card bad">
-  <div class="top"><span class="tag bad">不成立</span><span class="id">E-1214-03</span><span class="src">艾丽卡片 · 1日</span></div>
-  <p class="claim">“科创 50 能守住 1348”</p>
-  <table>
-    <tr><td class="k">当时成立的条件</td><td>12-14 收盘 ≥1348</td></tr>
-    <tr><td class="k">当时承认会错的条件</td><td>12-14 收盘 <1348</td></tr>
-    <tr><td class="k">实测（2026-12-14）</td><td>12-14 收 1333.12（−1.1%）；12-15 反弹至 1343.8（+0.80%），仍未收复 1348。</td></tr>
-    <tr><td class="k">判定</td><td><b>当日破位，次日反弹不足，关口失守已确认。</b></td></tr>
-  </table>
-  <p class="lesson"><b>错在哪：</b>这条是'观察项'被我自己写成了'预测项'。观察项应当写成'若破 1348 则说明X'，而不是'能守住'。句式错误会让观察项背上预测的账。</p>
-</div>
-
-<div class="card bad">
-  <div class="top"><span class="tag bad">不成立</span><span class="id">E-1214-02</span><span class="src">艾丽卡片 · 1日</span></div>
-  <p class="claim">“沪深两市成交额能守住 1.5 万亿”</p>
-  <table>
-    <tr><td class="k">当时成立的条件</td><td>12-14 收盘 ≥15000 亿</td></tr>
-    <tr><td class="k">当时承认会错的条件</td><td>12-14 收盘 <15000 亿</td></tr>
-    <tr><td class="k">实测（2026-12-14）</td><td>12-14 收盘 14895.46 亿（1.4895 万亿），差 104.5 亿；12-15 进一步缩至 13515 亿（缩 1380 亿）。</td></tr>
-    <tr><td class="k">判定</td><td><b>未守住，缺口 0.7%，且次日继续缩量，不是偶然。</b></td></tr>
-  </table>
-  <p class="lesson"><b>错在哪：</b>我给了'1.5 万亿'这个整数关口，但当日量能已在 1.49 万亿附近贴边——阈值贴着现状设，等于把'可能'写成'能'。以后贴边阈值一律下调 2% 作为安全边际，或直接改写成区间。</p>
-</div>
-
-<div class="card bad">
-  <div class="top"><span class="tag bad">不成立</span><span class="id">E-1214-01</span><span class="src">艾丽卡片 · 1日</span></div>
-  <p class="claim">“A股'消费接力'成立：上周五消费涨停潮是资金回流，不是一日游”</p>
-  <table>
-    <tr><td class="k">当时成立的条件</td><td>12-15 10:00 社零 ≥4.0% 且消费板块不回落</td></tr>
-    <tr><td class="k">当时承认会错的条件</td><td>12-15 10:00 社零 ≤3.0%</td></tr>
-    <tr><td class="k">实测（2026-12-15）</td><td>11月社零 44096 亿、同比 +0.5%（10月 +0.4%）；除汽车外 +2.8%，汽车类 −20.5%；固投 1-11 月 −8.9%。12-15 消费板块平均涨跌 −1.20%（同花顺消费 885 只）。</td></tr>
-    <tr><td class="k">判定</td><td><b>证伪条件触发：社零 0.5% 远低于 3.0% 阈值，消费板块当日回落 1.20%。'接力'不成立。</b></td></tr>
-  </table>
-  <p class="lesson"><b>错在哪：</b>这里要分清两件事：我当天的证伪条件写对了（社零≤3.0% 即作废），所以 12-15 一开盘就能立刻结账——机制是对的，缺的是'到点回来结'的动作。错的是主线押反：在已知 10 月社零只有 +0.4% 的前提下，我还给'周末五份表态'加了一层'情绪红利＝接力'的帽子，让叙事压过了手里已有的数据。以后凡'政策表态类'事件，先看当期硬数据的基数，再决定要不要用'接力'这种词。</p>
-</div>
 <h2>二 · 在验队列：还没到日子的<span>按验证日排序</span></h2>
 <table class="qt"><tr><th>验证日</th><th>判断</th><th>算对的条件</th><th>算错的条件</th></tr>
 
 <tr class="">
-  <td class="dt">2026-12-16<small>T+1</small></td>
-  <td><span class="mini">艾丽卡片</span>Anthropic 解禁（3.03 亿股）若跌超 5%，说明'AI 的钱在退'</td>
-  <td class="th">12-15 收盘跌幅 >5%</td>
-  <td class="th">12-15 收盘不跌或上涨</td>
-</tr>
-
-<tr class="">
-  <td class="dt">2026-12-16<small>T+1</small></td>
-  <td><span class="mini">艾丽卡片</span>A 股'结构行情'延续：12-16 成交继续缩量、消费板块不翻红</td>
-  <td class="th">成交 <=13515 亿 且 消费板块仍下跌</td>
-  <td class="th">放量站上 3700 且消费板块翻红</td>
-</tr>
-
-<tr class="">
-  <td class="dt">2026-12-17<small>T+2</small></td>
-  <td><span class="mini">艾丽卡片</span>12-16 美国 11 月 PPI 与零售双双弱于预期，1 月加息 82%–85% 的定价会松一格</td>
-  <td class="th">两项均低于预期，且加息概率回落至 80% 以下</td>
-  <td class="th">任一项超预期，加息概率升至 88% 以上</td>
-</tr>
-
-<tr class="">
-  <td class="dt">2026-12-17<small>T+2</small></td>
-  <td><span class="mini">流程自查</span>老仇评价事件位固定 5 件，章节不少于 18 个 h2；撑不起的位置写“本日无新增”，不得删栏或减事件位</td>
-  <td class="th">第 38 期事件位 = 5 件，且 h2 ≥ 18，无自行删减章节</td>
-  <td class="th">第 38 期事件位 < 5 件，或 h2 < 18，或未经用户同意缩减任何既定栏目</td>
+  <td class="dt">2026-12-18<small>T+3</small></td>
+  <td><span class="mini">艾丽卡片</span>A 股「单极行情」撑不住：12-17 成交跌破 13000 亿且通信转跌，则指数补跌</td>
+  <td class="th">12-17 成交 <13000 亿 且 通信板块收跌 且 上证收跌</td>
+  <td class="th">12-17 成交 ≥14000 亿 且 通信继续领涨</td>
 </tr>
 
 <tr class="">
@@ -158,6 +137,20 @@ footer{margin-top:44px;padding-top:14px;border-top:1px solid #e6e0cf;font-size:1
   <td><span class="mini">艾丽卡片</span>12-18 日银加息且日元升破 160，套息交易反向，美元先跌、黄金先弹</td>
   <td class="th">加息落地且 USDJPY <160</td>
   <td class="th">加息落地但 USDJPY 仍在 161 上方</td>
+</tr>
+
+<tr class="">
+  <td class="dt">2026-12-19<small>T+4</small></td>
+  <td><span class="mini">艾丽卡片</span>美光财报后存储链仍有动量：财报次日镁光/闪迪/西数仍收涨</td>
+  <td class="th">财报次日镁光、闪迪、西数三只中至少两只收涨，且费半不跌破 9000</td>
+  <td class="th">财报后两日内费半跌破 9000</td>
+</tr>
+
+<tr class="">
+  <td class="dt">2026-12-21<small>T+6</small></td>
+  <td><span class="mini">艾丽卡片</span>套息盘未散：12-18 日银加息至 1.5% 后，美元兑日元不跌破 160</td>
+  <td class="th">日银加息落地且决议后两日内 USDJPY 仍 ≥160</td>
+  <td class="th">决议后两日内 USDJPY 跌破 158</td>
 </tr>
 
 <tr class="">
@@ -221,6 +214,20 @@ footer{margin-top:44px;padding-top:14px;border-top:1px solid #e6e0cf;font-size:1
   <td><span class="mini">老仇评价</span>2027-06-30 退平台大限前，城投有息债务余额不会降到 65 万亿以下（2025 末 70.6 万亿）</td>
   <td class="th">2027-06 余额 >65 万亿</td>
   <td class="th">2027-06 余额 <=65 万亿</td>
+</tr>
+
+<tr class="">
+  <td class="dt">2027-06-30<small>T+197</small></td>
+  <td><span class="mini">老仇评价</span>曲线平坦化：2027-06 前 2-10 利差压到 10bp 以内（美银预测全年趋零）</td>
+  <td class="th">2027-01-01 至 2027-06-30 间任一日利差 ≤10bp</td>
+  <td class="th">区间内利差最低值仍 >30bp</td>
+</tr>
+
+<tr class="">
+  <td class="dt">2027-08-15<small>T+243</small></td>
+  <td><span class="mini">老仇评价</span>五大云厂商 2027H1 自由现金流合计转负（2026 约零、2027 全年约 −1310 亿的路径）</td>
+  <td class="th">2027 年上半年合计 FCF 为负</td>
+  <td class="th">2027 年上半年合计 FCF 仍为正且高于 2026H2</td>
 </tr>
 
 <tr class="">
