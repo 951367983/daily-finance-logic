@@ -52,16 +52,40 @@ footer{margin-top:44px;padding-top:14px;border-top:1px solid #e6e0cf;font-size:1
 <p class="sub">每条判断都带“什么时候验、什么算错”。到期就结账，错了写明错在哪一类。更新：2026-12-15</p></header>
 
 <div class="score">
-  <div><span class="n">10</span><span class="l">已结账</span></div>
-  <div class="g"><span class="n">3</span><span class="l">判对</span></div>
-  <div class="r"><span class="n">7</span><span class="l">判错</span></div>
-  <div><span class="n">30%</span><span class="l">命中率</span></div>
-  <div><span class="n">21</span><span class="l">在验队列</span></div>
+  <div><span class="n">12</span><span class="l">已结账</span></div>
+  <div class="g"><span class="n">4</span><span class="l">判对</span></div>
+  <div class="r"><span class="n">8</span><span class="l">判错</span></div>
+  <div><span class="n">33%</span><span class="l">命中率</span></div>
+  <div><span class="n">25</span><span class="l">在验队列</span></div>
   <div class="y"><span class="n">0</span><span class="l">已逾期未结</span></div>
 </div>
 
-<div class="big">今天结的五条里错了三条。<b>命中率 30%</b>，这个数字不好看，但它是真的——所以它有用。</div>
+<div class="big">今天结的五条里错了三条。<b>命中率 33%</b>，这个数字不好看，但它是真的——所以它有用。</div>
 <h2>一 · 今日结账：哪几条被打回来了<span>已填实测值</span></h2>
+
+<div class="card ok">
+  <div class="top"><span class="tag ok">成立</span><span class="id">E-1218-04</span><span class="src">艾丽卡片 · 3日</span></div>
+  <p class="claim">“日银加息不等于日元走强：到 12-21，USDJPY 不跌破 159”</p>
+  <table>
+    <tr><td class="k">当时成立的条件</td><td>12-21 前任一交易日收盘 USDJPY ≥159</td></tr>
+    <tr><td class="k">当时承认会错的条件</td><td>12-18 至 12-21 收盘 USDJPY 跌破 157.5</td></tr>
+    <tr><td class="k">实测（2026-12-21）</td><td>日银 12-18 加息 25bp 至 1.5% 后，USDJPY 由决议前 160.77 升至 161.78 收盘；12-19、12-20 为周末无交易，12-21 亚洲早盘仍在 161 附近。全区间未跌破 159，更未触及 fail_if 的 157.5。</td></tr>
+    <tr><td class="k">判定</td><td><b>成立</b></td></tr>
+  </table>
+  <p class="lesson"><b>错在哪：</b>对'加息≠货币升值'这条判断验证成功，原因是抓住了实际利率而非名义利率。可复用的口径：看利差看实际利率，看资金看套息成本；名义加息 25bp 在 250bp 以上的利差面前不构成方向。</p>
+</div>
+
+<div class="card bad">
+  <div class="top"><span class="tag bad">不成立</span><span class="id">E-1218-02</span><span class="src">艾丽卡片 · 1日</span></div>
+  <p class="claim">“美光盘后 −3% 属情绪错杀，12-18 美股收盘修复（收涨）”</p>
+  <table>
+    <tr><td class="k">当时成立的条件</td><td>12-18 美光收涨（涨幅 >0）</td></tr>
+    <tr><td class="k">当时承认会错的条件</td><td>12-18 美光收跌且跌幅超过 2%</td></tr>
+    <tr><td class="k">实测（2026-12-19）</td><td>美光 12-18 收盘 −6.22%（盘中一度 −11%），费半同日仅 +0.14%；存储链同跌：闪迪 −4.38%、西数 −3.93%、SK 海力士 −3.33%、希捷 −2.73%。</td></tr>
+    <tr><td class="k">判定</td><td><b>不成立</b></td></tr>
+  </table>
+  <p class="lesson"><b>错在哪：</b>把'盘后跌 3% 是错杀'当成了均值回归的默认解。存储链下跌不是情绪，是对 2027 年存储扩产与价格见顶的定价，属于'叙事内生的估值修正'，不该按情绪错杀处理。教训：只有出现新增基本面信息否定原逻辑时，才可判'错杀'；否则盘后跌幅本身就是信息。</p>
+</div>
 
 <div class="card bad">
   <div class="top"><span class="tag bad">不成立</span><span class="id">E-1217-02</span><span class="src">艾丽卡片 · 同日</span></div>
@@ -98,30 +122,6 @@ footer{margin-top:44px;padding-top:14px;border-top:1px solid #e6e0cf;font-size:1
   </table>
   <p class="lesson"><b>错在哪：</b>这就是复合判断没拆条的代价：一条里塞了「量能」和「板块」两个不同方向的条件，结果一半对一半错，结账时只能整条判错，损失了另一半的信息价值。以后一条判断只允许一个可数指标；要写两个，就拆成两条各自带 fail_if。</p>
 </div>
-
-<div class="card bad">
-  <div class="top"><span class="tag bad">不成立</span><span class="id">E-1215-04</span><span class="src">艾丽卡片 · 2日</span></div>
-  <p class="claim">“12-16 美国 11 月 PPI 与零售双双弱于预期，1 月加息 82%–85% 的定价会松一格”</p>
-  <table>
-    <tr><td class="k">当时成立的条件</td><td>两项均低于预期，且加息概率回落至 80% 以下</td></tr>
-    <tr><td class="k">当时承认会错的条件</td><td>任一项超预期，加息概率升至 88% 以上</td></tr>
-    <tr><td class="k">实测（2026-12-17）</td><td>美国 11 月 PPI：整体环比 −0.1%、同比 5.7%（预期 6.0%）；核心环比 +0.4%（预期 0.2%，两倍）、核心同比 4.9%（10 月由 4.7% 上修）。零售环比 0.0%（符合预期）、除汽车汽油 +0.7%（预期 0.6%）、控制组 +0.7%（预期 0.4%）。1 月加息概率 82.7%（一周前 74.1%）。</td></tr>
-    <tr><td class="k">判定</td><td><b>不成立。只有整体 PPI 同比弱于预期，核心 PPI 与零售控制组均强于预期，「双双弱于预期」不成立；「定价会松一格」也未发生（82.7% 高于一周前的 74.1%）。</b></td></tr>
-  </table>
-  <p class="lesson"><b>错在哪：</b>错在把「名义数字」当「方向」：整体 PPI 同比 5.7% 低于预期 6.0%，我读成「通胀在退」，但核心环比 0.4% 是预期的两倍、10 月上修，商品与服务已经背离。这正是 I1 第一条（商品降而服务不降＝偏粘性）要防的错，我自己写的规则自己没执行。以后凡见「同比低于预期」，必须先看核心环比方向再下结论。</p>
-</div>
-
-<div class="card bad">
-  <div class="top"><span class="tag bad">不成立</span><span class="id">E-1215-03</span><span class="src">艾丽卡片 · 1日</span></div>
-  <p class="claim">“Anthropic 解禁（3.03 亿股）若跌超 5%，说明'AI 的钱在退'”</p>
-  <table>
-    <tr><td class="k">当时成立的条件</td><td>12-15 收盘跌幅 >5%</td></tr>
-    <tr><td class="k">当时承认会错的条件</td><td>12-15 收盘不跌或上涨</td></tr>
-    <tr><td class="k">实测（2026-12-16）</td><td>Anthropic 12-15 收盘 129.22（+4.88%），盘中最高 131.84 创新高，较 83 美元 IPO 价 +56%；成交约 8700 万股（10 日均量 6400 万）。解禁 3.03 亿股（174M A 类 + 129M N 类）当日未被砸盘。</td></tr>
-    <tr><td class="k">判定</td><td><b>不成立。原文写的是条件句「若跌超 5% 则 AI 的钱在退」，实际解禁首日是上涨 4.88% 且创新高，前件未发生，整条判断（AI 资金在退）不成立。</b></td></tr>
-  </table>
-  <p class="lesson"><b>错在哪：</b>我把「风险提示」写成了「预测」。条件句不是预测，它没有观点；真正该问的是「解禁 3.03 亿股这么大的供给，为什么没砸下来」——答案是被动买盘（12-21 纳入纳指 100）与 IPO 锁定期结构。以后凡写「若 X 则 Y」，必须同时给出我对 X 会/不会发生的倾向与概率，否则这条不入档。</p>
-</div>
 <h2>二 · 在验队列：还没到日子的<span>按验证日排序</span></h2>
 <table class="qt"><tr><th>验证日</th><th>判断</th><th>算对的条件</th><th>算错的条件</th></tr>
 
@@ -140,13 +140,6 @@ footer{margin-top:44px;padding-top:14px;border-top:1px solid #e6e0cf;font-size:1
 </tr>
 
 <tr class="">
-  <td class="dt">2026-12-19<small>T+4</small></td>
-  <td><span class="mini">艾丽卡片</span>美光盘后 −3% 属情绪错杀，12-18 美股收盘修复（收涨）</td>
-  <td class="th">12-18 美光收涨（涨幅 >0）</td>
-  <td class="th">12-18 美光收跌且跌幅超过 2%</td>
-</tr>
-
-<tr class="">
   <td class="dt">2026-12-21<small>T+6</small></td>
   <td><span class="mini">艾丽卡片</span>套息盘未散：12-18 日银加息至 1.5% 后，美元兑日元不跌破 160</td>
   <td class="th">日银加息落地且决议后两日内 USDJPY 仍 ≥160</td>
@@ -162,9 +155,9 @@ footer{margin-top:44px;padding-top:14px;border-top:1px solid #e6e0cf;font-size:1
 
 <tr class="">
   <td class="dt">2026-12-21<small>T+6</small></td>
-  <td><span class="mini">艾丽卡片</span>日银加息不等于日元走强：到 12-21，USDJPY 不跌破 159</td>
-  <td class="th">12-21 前任一交易日收盘 USDJPY ≥159</td>
-  <td class="th">12-18 至 12-21 收盘 USDJPY 跌破 157.5</td>
+  <td><span class="mini">艾丽卡片</span>12 月 LPR 两个期限均不变（连续第 19 个月）</td>
+  <td class="th">1Y 维持 3.0%、5Y 维持 3.5%</td>
+  <td class="th">任一期限下调</td>
 </tr>
 
 <tr class="">
@@ -172,6 +165,27 @@ footer{margin-top:44px;padding-top:14px;border-top:1px solid #e6e0cf;font-size:1
   <td><span class="mini">艾丽卡片</span>资本成本压过 AI 需求：到 12-23，美债 10Y 仍在 4.9% 以上且费半站不上 10500</td>
   <td class="th">12-23 收盘 10Y ≥4.90% 且费半 <10500</td>
   <td class="th">12-23 收盘 10Y <4.75% 或费半 ≥10500</td>
+</tr>
+
+<tr class="">
+  <td class="dt">2026-12-23<small>T+8</small></td>
+  <td><span class="mini">艾丽卡片</span>美国通胀是外源点火、内源续烧：11 月核心 PCE 环比 ≥0.3%</td>
+  <td class="th">公布值环比 ≥0.3%</td>
+  <td class="th">公布值环比 ≤0.2%</td>
+</tr>
+
+<tr class="">
+  <td class="dt">2026-12-24<small>T+9</small></td>
+  <td><span class="mini">艾丽卡片</span>美股这轮是超卖修复 + 被动买盘，不是需求转向：本周内费半跑不赢标普 500</td>
+  <td class="th">12-21 至 12-24 期间，费半累计涨幅 < 标普 500 累计涨幅</td>
+  <td class="th">期间费半累计涨幅 ≥ 标普 500 累计涨幅</td>
+</tr>
+
+<tr class="">
+  <td class="dt">2026-12-25<small>T+10</small></td>
+  <td><span class="mini">艾丽卡片</span>A 股缩量结构市延续：本周日均成交低于 1.5 万亿</td>
+  <td class="th">12-21 至 12-25 每日成交额均 <15000 亿</td>
+  <td class="th">任一日成交额 ≥15000 亿</td>
 </tr>
 
 <tr class="">
@@ -259,6 +273,13 @@ footer{margin-top:44px;padding-top:14px;border-top:1px solid #e6e0cf;font-size:1
 </tr>
 
 <tr class="">
+  <td class="dt">2027-10-15<small>T+304</small></td>
+  <td><span class="mini">老仇评价</span>2027 年是名义收缩年：PPI 同比在 2027 年 9 月前落入负值（供给冲击退潮）</td>
+  <td class="th">2027-01 至 2027-09 任一月 PPI 同比 <0</td>
+  <td class="th">截至 2027-09 各月 PPI 同比均 ≥0.5%</td>
+</tr>
+
+<tr class="">
   <td class="dt">2027-12-31<small>T+381</small></td>
   <td><span class="mini">老仇第36期</span>美联储 2027 年再加 2 次、终点 4.50–4.75%，'降息门槛高、上半年加下半年停'</td>
   <td class="th">2027 全年加息 ≥2 次且年末利率 ≥4.50%</td>
@@ -270,6 +291,13 @@ footer{margin-top:44px;padding-top:14px;border-top:1px solid #e6e0cf;font-size:1
   <td><span class="mini">老仇评价</span>电力与并网是本轮 AI 扩张的第一约束：2027 年美国数据中心实际新增电力容量低于 20 吉瓦</td>
   <td class="th">2027 年实际新增 <20 吉瓦</td>
   <td class="th">2027 年实际新增 ≥28 吉瓦</td>
+</tr>
+
+<tr class="">
+  <td class="dt">2028-02-15<small>T+427</small></td>
+  <td><span class="mini">老仇评价</span>AI 的账单开始进利润表：四大云厂合计「折旧/资本开支」比率在 2027 年内抬到 40% 以上</td>
+  <td class="th">2027 任一季度合计折旧/资本开支 ≥40%（2026Q3 为约 19%）</td>
+  <td class="th">2027 四个季度均 <30%</td>
 </tr>
 </table>
 <h2>三 · 台账铁律：防止“慢慢跑丢”<span>规则先于结论</span></h2>
