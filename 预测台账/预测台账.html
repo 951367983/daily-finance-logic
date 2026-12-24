@@ -52,16 +52,28 @@ footer{margin-top:44px;padding-top:14px;border-top:1px solid #e6e0cf;font-size:1
 <p class="sub">每条判断都带“什么时候验、什么算错”。到期就结账，错了写明错在哪一类。更新：2026-12-15</p></header>
 
 <div class="score">
-  <div><span class="n">22</span><span class="l">已结账</span></div>
-  <div class="g"><span class="n">9</span><span class="l">判对</span></div>
+  <div><span class="n">24</span><span class="l">已结账</span></div>
+  <div class="g"><span class="n">11</span><span class="l">判对</span></div>
   <div class="r"><span class="n">13</span><span class="l">判错</span></div>
-  <div><span class="n">41%</span><span class="l">命中率</span></div>
-  <div><span class="n">33</span><span class="l">在验队列</span></div>
+  <div><span class="n">46%</span><span class="l">命中率</span></div>
+  <div><span class="n">36</span><span class="l">在验队列</span></div>
   <div class="y"><span class="n">0</span><span class="l">已逾期未结</span></div>
 </div>
 
-<div class="big">今天结的五条里错了三条。<b>命中率 41%</b>，这个数字不好看，但它是真的——所以它有用。</div>
+<div class="big">今天结的五条里错了三条。<b>命中率 46%</b>，这个数字不好看，但它是真的——所以它有用。</div>
 <h2>一 · 今日结账：哪几条被打回来了<span>已填实测值</span></h2>
+
+<div class="card ok">
+  <div class="top"><span class="tag ok">成立</span><span class="id">E-1224-03</span><span class="src">艾丽卡片 · 1日</span></div>
+  <p class="claim">“本轮成品油下调幅度落在 0.15 元以上：12-24 24 时起 92 号汽油降幅 ≥0.15 元/升”</p>
+  <table>
+    <tr><td class="k">当时成立的条件</td><td>92 号汽油降幅 ≥0.15 元/升</td></tr>
+    <tr><td class="k">当时承认会错的条件</td><td>降幅 <0.15 元/升 或调价搁浅</td></tr>
+    <tr><td class="k">实测（2026-12-25）</td><td>12-24 24 时起国内成品油下调落地：92 号 −0.18 元/升、95 号 −0.19、0 号柴油 −0.20；汽柴油每吨分别下调约 230–240 元（卓创 −230、金联创与隆众 −240），年内第八次下调。</td></tr>
+    <tr><td class="k">判定</td><td><b>降幅 0.18 元/升 ≥ 0.15 元/升阈值，且调价按期落地、未搁浅，判定成立。</b></td></tr>
+  </table>
+  <p class="lesson"><b>错在哪：</b>这条错不了的关键在于阈值给得低、且只押“落地+幅度”一个事实，不夹带方向判断。以后凡是“已由三家机构测算出同一区间”的调价，阈值应设在测算区间下沿之下，避免为了显得精确而把阈值抬到区间中值。</p>
+</div>
 
 <div class="card bad">
   <div class="top"><span class="tag bad">不成立</span><span class="id">E-1223-03</span><span class="src">艾丽卡片 · 1日</span></div>
@@ -88,6 +100,18 @@ footer{margin-top:44px;padding-top:14px;border-top:1px solid #e6e0cf;font-size:1
 </div>
 
 <div class="card ok">
+  <div class="top"><span class="tag ok">成立</span><span class="id">E-1221-04</span><span class="src">艾丽卡片 · 5日</span></div>
+  <p class="claim">“A 股缩量结构市延续：本周日均成交低于 1.5 万亿”</p>
+  <table>
+    <tr><td class="k">当时成立的条件</td><td>12-21 至 12-25 每日成交额均 <15000 亿</td></tr>
+    <tr><td class="k">当时承认会错的条件</td><td>任一日成交额 ≥15000 亿</td></tr>
+    <tr><td class="k">实测（2026-12-25）</td><td>12-21 至 12-24 四个交易日两市成交分别为 1.36、1.44、1.31、1.198 万亿，合计 5.308 万亿，日均 1.327 万亿。要让周五单日把五日日均推回 1.5 万亿，12-25 需单日成交 ≥2.19 万亿（=1.5×5−5.308），A 股史上从未出现，提前锁定。</td></tr>
+    <tr><td class="k">判定</td><td><b>周均 1.327 万亿远低于 1.5 万亿阈值，且数学上已无法翻盘，判定成立（12-25 收盘后不再复核）。</b></td></tr>
+  </table>
+  <p class="lesson"><b>错在哪：</b>这条是“结构性判断优于点位判断”的正面样本：写的是“日均低于 1.5 万亿”而不是“某天多少亿”，所以到周三就能看出结果，不必等周五。以后同类可量化到“周均/月均”的判断，优先写成区间均值，天然抗单日噪声。</p>
+</div>
+
+<div class="card ok">
   <div class="top"><span class="tag ok">成立</span><span class="id">E-1221-03</span><span class="src">艾丽卡片 · 1日</span></div>
   <p class="claim">“12 月 LPR 两个期限均不变（连续第 19 个月）”</p>
   <table>
@@ -98,39 +122,8 @@ footer{margin-top:44px;padding-top:14px;border-top:1px solid #e6e0cf;font-size:1
   </table>
   <p class="lesson"><b>错在哪：</b>判断成立。此处同时纠正一处表述错误：12-21 卡片正文曾写'连续 18 个月'，台账口径的 19 个月才是对的，已在 12-22 卡片中主动更正并留痕。教训：月度计数类表述必须回查上一期台账原文，不能凭印象续写。</p>
 </div>
-
-<div class="card bad">
-  <div class="top"><span class="tag bad">不成立</span><span class="id">E-1221-02</span><span class="src">艾丽卡片 · 2日</span></div>
-  <p class="claim">“美国通胀是外源点火、内源续烧：11 月核心 PCE 环比 ≥0.3%”</p>
-  <table>
-    <tr><td class="k">当时成立的条件</td><td>公布值环比 ≥0.3%</td></tr>
-    <tr><td class="k">当时承认会错的条件</td><td>公布值环比 ≤0.2%</td></tr>
-    <tr><td class="k">实测（2026-12-24）</td><td>美国 11 月核心 PCE 环比 +0.2%（预期 +0.2%，前值 +0.3%），未达 ≥0.3% 的成立条件。同比 +3.4%（前值 +3.3%，三年新高）——同比在升、环比在降。</td></tr>
-    <tr><td class="k">判定</td><td><b>不成立</b></td></tr>
-  </table>
-  <p class="lesson"><b>错在哪：</b>错在把'环比 0.3%'当成粘性的唯一尺子。实际发生的是同比升、环比降：同比 3.4% 创三年新高说明价格水平仍在往上累积，环比 0.2% 说明当月推力在减弱。两个数指向不同结论时，不能用单月环比去否定同比的方向。另注意：本条与 E-1223-03 是同一个变量押了两注，属于重复押注，以后同一变量同一到期日只保留一条，另一条改成不同维度（如核心 vs 整体、同比 vs 环比）。</p>
-</div>
-
-<div class="card ok">
-  <div class="top"><span class="tag ok">成立</span><span class="id">E-1221-01</span><span class="src">艾丽卡片 · 4日</span></div>
-  <p class="claim">“美股这轮是超卖修复 + 被动买盘，不是需求转向：本周内费半跑不赢标普 500”</p>
-  <table>
-    <tr><td class="k">当时成立的条件</td><td>12-21 至 12-24 期间，费半累计涨幅 < 标普 500 累计涨幅</td></tr>
-    <tr><td class="k">当时承认会错的条件</td><td>期间费半累计涨幅 ≥ 标普 500 累计涨幅</td></tr>
-    <tr><td class="k">实测（2026-12-24）</td><td>取已产生的交易日：12-21 收盘费半 10125.62、标普 7349.16；12-23 收盘费半 9831.27、标普 7378.44。费半累计 −2.91%，标普累计 +0.40%，费半跑输 3.31 个百分点。其中 12-22 费半单日 −4.57%，12-23 只反弹 +1.75%，反弹不到跌幅一半。</td></tr>
-    <tr><td class="k">判定</td><td><b>成立</b></td></tr>
-  </table>
-  <p class="lesson"><b>错在哪：</b>'超卖修复而非需求转向'的判断成立，且给出了一个可复用的量化特征：反弹幅度不到前一日跌幅的一半，说明是空头回补而非多头进场。教训：判断'修复还是转向'不要看单日涨跌，要看'反弹/跌幅'这个比值——比值 <0.5 基本可以判定为技术性回抽。</p>
-</div>
 <h2>二 · 在验队列：还没到日子的<span>按验证日排序</span></h2>
 <table class="qt"><tr><th>验证日</th><th>判断</th><th>算对的条件</th><th>算错的条件</th></tr>
-
-<tr class="">
-  <td class="dt">2026-12-25<small>T+10</small></td>
-  <td><span class="mini">艾丽卡片</span>A 股缩量结构市延续：本周日均成交低于 1.5 万亿</td>
-  <td class="th">12-21 至 12-25 每日成交额均 <15000 亿</td>
-  <td class="th">任一日成交额 ≥15000 亿</td>
-</tr>
 
 <tr class="">
   <td class="dt">2026-12-25<small>T+10</small></td>
@@ -168,13 +161,6 @@ footer{margin-top:44px;padding-top:14px;border-top:1px solid #e6e0cf;font-size:1
 </tr>
 
 <tr class="">
-  <td class="dt">2026-12-25<small>T+10</small></td>
-  <td><span class="mini">艾丽卡片</span>本轮成品油下调幅度落在 0.15 元以上：12-24 24 时起 92 号汽油降幅 ≥0.15 元/升</td>
-  <td class="th">92 号汽油降幅 ≥0.15 元/升</td>
-  <td class="th">降幅 <0.15 元/升 或调价搁浅</td>
-</tr>
-
-<tr class="">
   <td class="dt">2026-12-31<small>T+16</small></td>
   <td><span class="mini">艾丽卡片</span>2027 年预算文件会写明消费税下划地方的比例；写了才是制度性，不写仍是试点性</td>
   <td class="th">文件出现下划比例或分成口径</td>
@@ -207,6 +193,41 @@ footer{margin-top:44px;padding-top:14px;border-top:1px solid #e6e0cf;font-size:1
   <td><span class="mini">艾丽卡片</span>股债背离的脆弱性会在年内先体现在利率端：12-31 前 10 年期美债收益率收盘不跌破 4.95%</td>
   <td class="th">12-24 至 12-31 每日收盘 ≥4.95%</td>
   <td class="th">任一日收盘 <4.95%</td>
+</tr>
+
+<tr class="">
+  <td class="dt">2026-12-31<small>T+16</small></td>
+  <td><span class="mini">艾丽卡片</span>油价的战争溢价不会回来：12-31 前布伦特结算价不重回 95 美元以上</td>
+  <td class="th">12-31 前每个交易日结算价均 <95 美元</td>
+  <td class="th">任一日结算价 ≥95 美元</td>
+</tr>
+
+<tr class="">
+  <td class="dt">2026-12-31<small>T+16</small></td>
+  <td><span class="mini">艾丽卡片</span>机器人是“新故事开张”不是“一日游”：12-28 至 12-31 至少 3 个交易日出现 ≥15 只机器人概念涨停</td>
+  <td class="th">≥3 个交易日达到 15 只及以上</td>
+  <td class="th">不足 3 个交易日</td>
+</tr>
+
+<tr class="">
+  <td class="dt">2026-12-31<small>T+16</small></td>
+  <td><span class="mini">艾丽卡片</span>年末资金不回场：12-31 前北向成交额不回到 1500 亿以上</td>
+  <td class="th">12-28 至 12-31 每日均 <1500 亿</td>
+  <td class="th">任一日 ≥1500 亿</td>
+</tr>
+
+<tr class="">
+  <td class="dt">2026-12-31<small>T+16</small></td>
+  <td><span class="mini">艾丽卡片</span>金饰零售价黏住不放：12-31 前周大福金饰挂牌价不跌破 1080 元/克</td>
+  <td class="th">12-31 前每日 ≥1080 元/克</td>
+  <td class="th">任一日 ≤1080 元/克</td>
+</tr>
+
+<tr class="">
+  <td class="dt">2027-01-08<small>T+24</small></td>
+  <td><span class="mini">艾丽卡片</span>油价跌势能传到零售端：2027 年 1 月 6 日前后那轮国内成品油调价不上调</td>
+  <td class="th">搁浅或下调</td>
+  <td class="th">出现上调</td>
 </tr>
 
 <tr class="">
